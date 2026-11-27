@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20 04:06",
+ "generated": "2026-11-27 05:02",
  "scope": "local",
  "places": [
   {
@@ -12,9 +12,9 @@
     "road_address": "월호로 70 2층",
     "x": 127.2077318,
     "y": 37.5547759,
-    "score": 4.89,
-    "reviews": 689,
-    "blog_reviews": 608,
+    "score": 4.9,
+    "reviews": 728,
+    "blog_reviews": 584,
     "status": "영업 중",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -46,9 +46,9 @@
     "phone": null
    },
    "rating": {
-    "pooled": 4.89,
-    "bayes": 4.86,
-    "total_reviews": 689,
+    "pooled": 4.9,
+    "bayes": 4.87,
+    "total_reviews": 728,
     "source": "네이버"
    },
    "nav": {
@@ -189,17 +189,17 @@
     ]
    },
    "scores": {
-    "total": 84.1,
+    "total": 84.2,
     "tier": "조건부",
     "breakdown": {
-     "reputation": 32.1,
+     "reputation": 32.2,
      "evidence": 23,
      "family_fit": 19,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 25,
-     "review_pts": 7.1,
+     "review_pts": 7.2,
      "source_count": 3,
      "mode_a": 9,
      "mode_b": 10,
@@ -219,7 +219,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2015604890",
@@ -232,8 +232,8 @@
     "x": 127.1977704,
     "y": 37.5666509,
     "score": 4.94,
-    "reviews": 1040,
-    "blog_reviews": 386,
+    "reviews": 1091,
+    "blog_reviews": 396,
     "status": "곧 영업 시작",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -277,7 +277,7 @@
    "rating": {
     "pooled": 4.94,
     "bayes": 4.92,
-    "total_reviews": 1041,
+    "total_reviews": 1092,
     "source": "네이버"
    },
    "nav": {
@@ -377,17 +377,17 @@
     ]
    },
    "scores": {
-    "total": 81.8,
+    "total": 81.9,
     "tier": "조건부",
     "breakdown": {
-     "reputation": 32.5,
+     "reputation": 32.6,
      "evidence": 22.3,
      "family_fit": 17,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 25,
-     "review_pts": 7.5,
+     "review_pts": 7.6,
      "source_count": 3,
      "mode_a": 12,
      "mode_b": 5,
@@ -405,8 +405,8 @@
     "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 84,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 91,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1386170219",
@@ -419,8 +419,8 @@
     "x": 127.2077541,
     "y": 37.5548214,
     "score": 4.87,
-    "reviews": 7144,
-    "blog_reviews": 618,
+    "reviews": 7240,
+    "blog_reviews": 623,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -443,7 +443,7 @@
     "kakao_url": "http://place.map.kakao.com/782228919",
     "kakao_road_address": "경기 하남시 월호로 70",
     "rating": 4.9,
-    "review_count": 1404,
+    "review_count": 1430,
     "status": "Y",
     "dist_m": 11,
     "facility_icons": [
@@ -467,7 +467,7 @@
    "rating": {
     "pooled": 4.87,
     "bayes": 4.86,
-    "total_reviews": 8548,
+    "total_reviews": 8670,
     "source": "네이버"
    },
    "nav": {
@@ -669,7 +669,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 5,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-20388227",
@@ -682,8 +682,8 @@
     "x": 127.2098246,
     "y": 37.5538854,
     "score": null,
-    "reviews": 4408,
-    "blog_reviews": 1497,
+    "reviews": 4409,
+    "blog_reviews": 1501,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -708,7 +708,6 @@
     "status": "Y",
     "dist_m": 6,
     "facility_icons": [
-     "주차가능",
      "반려견동반",
      "예약가능",
      "포장가능"
@@ -729,7 +728,7 @@
    "rating": {
     "pooled": 5.0,
     "bayes": 4.79,
-    "total_reviews": 4691,
+    "total_reviews": 4692,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -937,8 +936,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 69,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 76,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2099748636",
@@ -950,9 +949,9 @@
     "road_address": "미사강변중앙로 161 제1층 114호, 115호 건물뒷편 수변공원라인",
     "x": 127.1906183,
     "y": 37.5611436,
-    "score": 4.9,
-    "reviews": 5662,
-    "blog_reviews": 256,
+    "score": 4.91,
+    "reviews": 5737,
+    "blog_reviews": 259,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -981,9 +980,9 @@
     "phone": null
    },
    "rating": {
-    "pooled": 4.9,
-    "bayes": 4.89,
-    "total_reviews": 5662,
+    "pooled": 4.91,
+    "bayes": 4.9,
+    "total_reviews": 5737,
     "source": "네이버"
    },
    "nav": {
@@ -1126,8 +1125,220 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 67,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 74,
+   "verified_at": "2026-11-27"
+  },
+  {
+   "id": "naver-37568258",
+   "name": "그린플레이트 하남점",
+   "kind": "restaurant",
+   "naver": {
+    "place_id": "37568258",
+    "category": "한식",
+    "road_address": "덕풍동로 111-33 푸르지오시티 2층",
+    "x": 127.2081075,
+    "y": 37.5522169,
+    "score": 4.71,
+    "reviews": 8410,
+    "blog_reviews": 996,
+    "status": "영업 중",
+    "new_open": false,
+    "new_open_since": null,
+    "conveniences": [
+     "예약",
+     "단체 이용 가능",
+     "무선 인터넷",
+     "남/녀 화장실 구분",
+     "유아의자",
+     "대기공간",
+     "주차"
+    ],
+    "phone": "0507-1322-6602"
+   },
+   "kakao": {
+    "found": true,
+    "kakao_id": "27498083",
+    "kakao_url": "http://place.map.kakao.com/27498083",
+    "kakao_road_address": "경기 하남시 덕풍동로 111-33",
+    "rating": 4.5,
+    "review_count": 72,
+    "status": "Y",
+    "dist_m": 11,
+    "facility_icons": [
+     "예약가능"
+    ],
+    "store_infos": [
+     {
+      "title": "주차",
+      "summary": "건물 내 지하주차장 2시간 무료 주차 가능"
+     },
+     {
+      "title": "기타",
+      "summary": "화장실 남녀분리"
+     }
+    ],
+    "headline": "영업 중",
+    "phone": ""
+   },
+   "rating": {
+    "pooled": 4.71,
+    "bayes": 4.7,
+    "total_reviews": 8482,
+    "source": "네이버"
+   },
+   "nav": {
+    "app_navigation": "nmap://navigation?dlat=37.5522169&dlng=127.2081075&dname=%EA%B7%B8%EB%A6%B0%ED%94%8C%EB%A0%88%EC%9D%B4%ED%8A%B8%20%ED%95%98%EB%82%A8%EC%A0%90&appname=kr.familytrip.misa",
+    "app_route": "nmap://route/car?dlat=37.5522169&dlng=127.2081075&dname=%EA%B7%B8%EB%A6%B0%ED%94%8C%EB%A0%88%EC%9D%B4%ED%8A%B8%20%ED%95%98%EB%82%A8%EC%A0%90&appname=kr.familytrip.misa",
+    "app_place": "nmap://place?lat=37.5522169&lng=127.2081075&name=%EA%B7%B8%EB%A6%B0%ED%94%8C%EB%A0%88%EC%9D%B4%ED%8A%B8%20%ED%95%98%EB%82%A8%EC%A0%90&appname=kr.familytrip.misa",
+    "web_place": "https://map.naver.com/p/entry/place/37568258",
+    "mobile_place": "https://m.place.naver.com/place/37568258/home"
+   },
+   "drive": {
+    "min": 3.9,
+    "km": 2.63,
+    "method": "OSRM(교통 미반영)"
+   },
+   "walk": {
+    "min": 24.9,
+    "km": 1.87,
+    "method": "OSM foot"
+   },
+   "price": {
+    "est_meal_4p": null,
+    "menus_sample": []
+   },
+   "family": {
+    "mode_a": [
+     "아이동반",
+     "유아의자"
+    ],
+    "mode_b": {
+     "positive": [
+      {
+       "label": "넓고 여유",
+       "quote": "판이 보이고 좌측으로가면 나와요 하남풍산역 맛집 분위기 안으로 들어가면 생각보다 매장이 넓어요! 가운데 샐러드바가 크게 있고 주변으로 테이블이 배치되어 있는데 테이블 간격",
+       "src": "naver-blog-excerpt:https://m.blog.naver.com/life4343/224394672093",
+       "date": "2026.08.30."
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "매장이 넓어요! 가운데 샐러드바가 크게 있고 주변으로 테이블이 배치되어 있는데 테이블 간격도 답답하지 않았어요. 저희는 평일 저녁에 방문했는데 식사하고 계신 분들이 꽤 있",
+       "src": "naver-blog-excerpt:https://m.blog.naver.com/life4343/224394672093",
+       "date": "2026.08.30."
+      },
+      {
+       "label": "엘리베이터/1층/평지",
+       "quote": "제가 하단에 매장위치와 연락처를 첨부해 놓을테니 전화예약도 가능할 것 같아요~ 1층에 위치한 공차 매장과 연계되어 할인 이벤트도 보이네요. 매장이 넓고 실내가 깔끔해서 각",
+       "src": "naver-blog-excerpt:https://m.blog.naver.com/guini421/224364838805",
+       "date": "2026.08.01."
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "가능할 것 같아요~ 1층에 위치한 공차 매장과 연계되어 할인 이벤트도 보이네요. 매장이 넓고 실내가 깔끔해서 각종 모임이나 단체모임에도 괜찮은 것 같아요. 10년 전 하남",
+       "src": "naver-blog-excerpt:https://m.blog.naver.com/guini421/224364838805",
+       "date": "2026.08.01."
+      },
+      {
+       "label": "주차",
+       "quote": "건물 내 지하주차장 2시간 무료 주차 가능",
+       "src": "kakao-info:27498083",
+       "date": null
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "보이고 좌측으로가면 나와요 하남풍산역 맛집 분위기 ​ 안으로 들어가면 생각보다 매장이 넓어요! 가운데 샐러드바가 크게 있고 주변으로 테이블이 배치되어 있는데 테이블 간격",
+       "src": "naver-blog:https://m.blog.naver.com/life4343/224394672093",
+       "date": "2026.08.30."
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "매장이 넓어요! 가운데 샐러드바가 크게 있고 주변으로 테이블이 배치되어 있는데 테이블 간격도 답답하지 않았어요. ​ ​ 저희는 평일 저녁에 방문했는데 식사하고 계신 분들이",
+       "src": "naver-blog:https://m.blog.naver.com/life4343/224394672093",
+       "date": "2026.08.30."
+      },
+      {
+       "label": "엘리베이터/1층/평지",
+       "quote": "제가 하단에 매장위치와 연락처를 첨부해 놓을테니 전화예약도 가능할 것 같아요~ 1층에 위치한 공차 매장과 연계되어 할인 이벤트도 보이네요. ​ ​ 매장이 넓고 실내가 깔끔",
+       "src": "naver-blog:https://m.blog.naver.com/guini421/224364838805",
+       "date": "2026.08.01."
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "것 같아요~ 1층에 위치한 공차 매장과 연계되어 할인 이벤트도 보이네요. ​ ​ 매장이 넓고 실내가 깔끔해서 각종 모임이나 단체모임에도 괜찮은 것 같아요. 10년 전 하남",
+       "src": "naver-blog:https://m.blog.naver.com/guini421/224364838805",
+       "date": "2026.08.01."
+      }
+     ],
+     "negative": [],
+     "verdict": "확인 필요",
+     "unknown": [
+      "좌석 형태(입식/좌식)"
+     ],
+     "soft_food": false
+    },
+    "bath": []
+   },
+   "sources": {
+    "blogs": [
+     {
+      "url": "https://m.blog.naver.com/life4343/224394672093",
+      "title": "하남 샤브샤브 맛집 풍산동 그린플레이트 가성비 샐러드바 푸짐한 곳!",
+      "date": "2026.08.30.",
+      "days_ago": 27,
+      "author": "꾸꾸뿌뿌",
+      "chars": 2738,
+      "sponsored": false
+     },
+     {
+      "url": "https://m.blog.naver.com/guini421/224364838805",
+      "title": "40여가지의 다양한 샐러드바와 디저트까지 풀코스로 즐길 수 있는 하남 샤브샤브 맛집, 모임하기 좋은 그린플레이트",
+      "date": "2026.08.01.",
+      "days_ago": 56,
+      "author": "귀니",
+      "chars": 3422,
+      "sponsored": false
+     }
+    ],
+    "youtube": []
+   },
+   "scores": {
+    "total": 76.8,
+    "tier": "추천",
+    "breakdown": {
+     "reputation": 34.8,
+     "evidence": 18,
+     "family_fit": 14,
+     "practicality": 10
+    },
+    "detail": {
+     "rating_pts": 25,
+     "review_pts": 9.8,
+     "source_count": 2,
+     "mode_a": 6,
+     "mode_b": 8,
+     "bath_pts": 0,
+     "drive_pts": 8,
+     "cost_pts": 2
+    },
+    "gates": {
+     "pass": true,
+     "failed": []
+    }
+   },
+   "flags": [
+    "고평점(≥4.5)",
+    "휴관·휴무일 언급 — 가기 전 확인"
+   ],
+   "plan_notes": [
+    {
+     "label": "휴관·휴무일",
+     "quote": "16:30~17:30 라스트오더 20:00 매주 수요일 휴무 전화번호: 031-793-6602 ​ ​",
+     "src": "naver-blog:https://m.blog.naver.com/guini421/224364838805",
+     "date": "2026.08.01."
+    }
+   ],
+   "evidence_days_ago": 89,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2094295419",
@@ -1140,8 +1351,8 @@
     "x": 127.2026635,
     "y": 37.5726029,
     "score": 4.87,
-    "reviews": 7560,
-    "blog_reviews": 496,
+    "reviews": 7726,
+    "blog_reviews": 501,
     "status": "곧 영업 시작",
     "new_open": false,
     "new_open_since": null,
@@ -1163,7 +1374,7 @@
     "kakao_url": "http://place.map.kakao.com/1463972437",
     "kakao_road_address": "경기 하남시 미사동로 66",
     "rating": 3.4,
-    "review_count": 35,
+    "review_count": 36,
     "status": "Y",
     "dist_m": 2,
     "facility_icons": [
@@ -1186,7 +1397,7 @@
    "rating": {
     "pooled": 4.87,
     "bayes": 4.86,
-    "total_reviews": 7595,
+    "total_reviews": 7762,
     "source": "네이버"
    },
    "nav": {
@@ -1342,8 +1553,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 67,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 74,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2003229178",
@@ -1356,8 +1567,8 @@
     "x": 127.1931705,
     "y": 37.563937,
     "score": 5,
-    "reviews": 5896,
-    "blog_reviews": 155,
+    "reviews": 5930,
+    "blog_reviews": 157,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -1365,6 +1576,7 @@
      "무선 인터넷",
      "남/녀 화장실 구분",
      "유아의자",
+     "단체 이용 가능",
      "주차"
     ],
     "phone": "0507-1392-1017"
@@ -1386,7 +1598,7 @@
    "rating": {
     "pooled": 5,
     "bayes": 4.99,
-    "total_reviews": 5896,
+    "total_reviews": 5930,
     "source": "네이버"
    },
    "nav": {
@@ -1504,7 +1716,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 7,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1603270165",
@@ -1516,9 +1728,9 @@
     "road_address": "미사강변한강로 135 스카이폴리스 다동 143호",
     "x": 127.1937643,
     "y": 37.5767812,
-    "score": 4.87,
-    "reviews": 5625,
-    "blog_reviews": 170,
+    "score": 4.86,
+    "reviews": 5655,
+    "blog_reviews": 172,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -1561,9 +1773,9 @@
     "phone": "031-699-2311"
    },
    "rating": {
-    "pooled": 4.87,
-    "bayes": 4.86,
-    "total_reviews": 5652,
+    "pooled": 4.86,
+    "bayes": 4.85,
+    "total_reviews": 5682,
     "source": "네이버"
    },
    "nav": {
@@ -1674,8 +1886,207 @@
     "부드러운 음식 메뉴 있음"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 64,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 71,
+   "verified_at": "2026-11-27"
+  },
+  {
+   "id": "naver-1083885273",
+   "name": "뽕사부 미사점",
+   "kind": "restaurant",
+   "naver": {
+    "place_id": "1083885273",
+    "category": "중식당",
+    "road_address": "미사대로 572 1층",
+    "x": 127.2083497,
+    "y": 37.5556647,
+    "score": 4.75,
+    "reviews": 5300,
+    "blog_reviews": 2063,
+    "status": "영업 중",
+    "new_open": false,
+    "new_open_since": null,
+    "conveniences": [
+     "단체 이용 가능",
+     "포장",
+     "배달",
+     "예약",
+     "무선 인터넷",
+     "남/녀 화장실 구분",
+     "유아의자",
+     "주차"
+    ],
+    "phone": "0507-1484-5203"
+   },
+   "kakao": {
+    "found": true,
+    "kakao_id": "1748447998",
+    "kakao_url": "http://place.map.kakao.com/1748447998",
+    "kakao_road_address": "경기 하남시 미사대로 572",
+    "rating": 3.0,
+    "review_count": 49,
+    "status": "Y",
+    "dist_m": 11,
+    "facility_icons": [
+     "주차가능",
+     "예약가능",
+     "포장가능",
+     "배달가능"
+    ],
+    "store_infos": [
+     {
+      "title": "기타",
+      "summary": "화장실 남녀분리, 매장 내 화장실"
+     }
+    ],
+    "headline": "영업 중",
+    "phone": "031-796-5200"
+   },
+   "rating": {
+    "pooled": 4.75,
+    "bayes": 4.74,
+    "total_reviews": 5349,
+    "source": "네이버"
+   },
+   "nav": {
+    "app_navigation": "nmap://navigation?dlat=37.5556647&dlng=127.2083497&dname=%EB%BD%95%EC%82%AC%EB%B6%80%20%EB%AF%B8%EC%82%AC%EC%A0%90&appname=kr.familytrip.misa",
+    "app_route": "nmap://route/car?dlat=37.5556647&dlng=127.2083497&dname=%EB%BD%95%EC%82%AC%EB%B6%80%20%EB%AF%B8%EC%82%AC%EC%A0%90&appname=kr.familytrip.misa",
+    "app_place": "nmap://place?lat=37.5556647&lng=127.2083497&name=%EB%BD%95%EC%82%AC%EB%B6%80%20%EB%AF%B8%EC%82%AC%EC%A0%90&appname=kr.familytrip.misa",
+    "web_place": "https://map.naver.com/p/entry/place/1083885273",
+    "mobile_place": "https://m.place.naver.com/place/1083885273/home"
+   },
+   "drive": {
+    "min": 3.1,
+    "km": 2.42,
+    "method": "OSRM(교통 미반영)"
+   },
+   "walk": {
+    "min": 25.4,
+    "km": 1.91,
+    "method": "OSM foot"
+   },
+   "price": {
+    "est_meal_4p": null,
+    "menus_sample": []
+   },
+   "family": {
+    "mode_a": [
+     "아이동반",
+     "유아의자"
+    ],
+    "mode_b": {
+     "positive": [
+      {
+       "label": "주차",
+       "quote": "해 봐요! 영업시간 및 위치정보 가족 외식이나 단체 모임에도 적합한 넓은 매장과 주차 공간을 가진 24시간 중식당 주차는 옆에 공가게국밥이랑 같이 쓰기 때문에 넓습니다!",
+       "src": "naver-blog-excerpt:https://m.blog.naver.com/anmats/224411785076",
+       "date": "2026.09.16."
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "녀와서 포스팅해 봐요! 영업시간 및 위치정보 가족 외식이나 단체 모임에도 적합한 넓은 매장과 주차 공간을 가진 24시간 중식당 주차는 옆에 공가게국밥이랑 같이 쓰기 때문에",
+       "src": "naver-blog-excerpt:https://m.blog.naver.com/anmats/224411785076",
+       "date": "2026.09.16."
+      },
+      {
+       "label": "주차",
+       "quote": "미사점 경기 하남시 덕풍동 26-12 (미사대로 572) 031-796-5200 주차 가능 P.S. 수행 전 '일피노'에서 찍은 S90 B6 사진들입니다. 5.1미터에 달",
+       "src": "naver-blog-excerpt:https://m.cafe.naver.com/bimmerwerks/952731?query=%EB%B9%84%EB%A8%B8%EB%B2%A0%EB%A5%B4%ED%81%AC%20BMW%20%EB%8F%99%ED%98%B8%ED%9A%8C",
+       "date": "2024.05.31."
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "맛집 뽕사부는 짬뽕으로 이름이 알려진 중식 프랜차이즈인데요 미사점은 그중에서도 매장 크기가 크고 넉넉한 편이에요. 무엇보다 주차가 널널하고 24시간 영업하는게 마음에",
+       "src": "naver-blog-excerpt:https://m.blog.naver.com/luvsjy850/224400752562",
+       "date": "2026.09.06."
+      },
+      {
+       "label": "화장실 가까움",
+       "quote": "화장실 남녀분리, 매장 내 화장실",
+       "src": "kakao-info:1748447998",
+       "date": null
+      },
+      {
+       "label": "주차",
+       "quote": "해 봐요! 영업시간 및 위치정보 가족 외식이나 단체 모임에도 적합한 넓은 매장과 주차 공간을 가진 24시간 중식당 뽕사부 미사점 경기도 하남시 미사대로 572 1층 주차는",
+       "src": "naver-blog:https://m.blog.naver.com/anmats/224411785076",
+       "date": "2026.09.16."
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "녀와서 포스팅해 봐요! 영업시간 및 위치정보 가족 외식이나 단체 모임에도 적합한 넓은 매장과 주차 공간을 가진 24시간 중식당 뽕사부 미사점 경기도 하남시 미사대로 572",
+       "src": "naver-blog:https://m.blog.naver.com/anmats/224411785076",
+       "date": "2026.09.16."
+      },
+      {
+       "label": "넓고 여유",
+       "quote": "맛집 뽕사부는 짬뽕으로 이름이 알려진 중식 프랜차이즈인데요 미사점은 그중에서도 매장 크기가 크고 넉넉한 편이에요. 무엇보다 주차가 널널하고 24시간 영업하는게 마음에",
+       "src": "naver-blog:https://m.blog.naver.com/luvsjy850/224400752562",
+       "date": "2026.09.06."
+      }
+     ],
+     "negative": [],
+     "verdict": "확인 필요",
+     "unknown": [
+      "좌석 형태(입식/좌식)",
+      "층·계단·엘리베이터"
+     ],
+     "soft_food": false
+    },
+    "bath": []
+   },
+   "sources": {
+    "blogs": [
+     {
+      "url": "https://m.blog.naver.com/anmats/224411785076",
+      "title": "&lt;경기 하남&gt;&#39;뽕사부 미사점&#39; 주차도 편한 24시간 중식 맛집인데 소주가 3천원..?!쯔양이 먹은 맛집 중식당",
+      "date": "2026.09.16.",
+      "days_ago": 10,
+      "author": "안주소",
+      "chars": 1770,
+      "sponsored": false
+     },
+     {
+      "url": "https://m.blog.naver.com/luvsjy850/224400752562",
+      "title": "하남 미사 맛집 뽕사부 짬뽕 : 24시간 언제나 짬뽕을 먹을 수 있어요",
+      "date": "2026.09.06.",
+      "days_ago": 20,
+      "author": "지롱",
+      "chars": 1492,
+      "sponsored": false
+     }
+    ],
+    "youtube": []
+   },
+   "scores": {
+    "total": 74.3,
+    "tier": "추천",
+    "breakdown": {
+     "reputation": 34.3,
+     "evidence": 18,
+     "family_fit": 12,
+     "practicality": 10
+    },
+    "detail": {
+     "rating_pts": 25,
+     "review_pts": 9.3,
+     "source_count": 2,
+     "mode_a": 6,
+     "mode_b": 6,
+     "bath_pts": 0,
+     "drive_pts": 8,
+     "cost_pts": 2
+    },
+    "gates": {
+     "pass": true,
+     "failed": []
+    }
+   },
+   "flags": [
+    "고평점(≥4.5)"
+   ],
+   "plan_notes": [],
+   "evidence_days_ago": 72,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-13272354",
@@ -1688,8 +2099,8 @@
     "x": 127.1756387,
     "y": 37.5869335,
     "score": 4.79,
-    "reviews": 3583,
-    "blog_reviews": 1972,
+    "reviews": 3597,
+    "blog_reviews": 1975,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -1721,7 +2132,7 @@
    "rating": {
     "pooled": 4.79,
     "bayes": 4.77,
-    "total_reviews": 3583,
+    "total_reviews": 3597,
     "source": "네이버"
    },
    "nav": {
@@ -1861,7 +2272,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1504823470",
@@ -1874,8 +2285,8 @@
     "x": 127.1895898,
     "y": 37.5629082,
     "score": 4.87,
-    "reviews": 8055,
-    "blog_reviews": 1052,
+    "reviews": 8074,
+    "blog_reviews": 1050,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -1907,7 +2318,7 @@
    "rating": {
     "pooled": 4.87,
     "bayes": 4.86,
-    "total_reviews": 8055,
+    "total_reviews": 8074,
     "source": "네이버"
    },
    "nav": {
@@ -2021,8 +2432,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 127,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 134,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1271052786",
@@ -2035,8 +2446,8 @@
     "x": 127.2164159,
     "y": 37.5493134,
     "score": null,
-    "reviews": 6000,
-    "blog_reviews": 1892,
+    "reviews": 6002,
+    "blog_reviews": 1894,
     "status": "오늘 휴무",
     "new_open": false,
     "new_open_since": null,
@@ -2049,7 +2460,7 @@
     "kakao_url": "http://place.map.kakao.com/462601",
     "kakao_road_address": "경기 하남시 미사대로 672",
     "rating": 4.2,
-    "review_count": 269,
+    "review_count": 270,
     "status": "Y",
     "dist_m": 9,
     "facility_icons": [
@@ -2068,7 +2479,7 @@
    "rating": {
     "pooled": 5.0,
     "bayes": 4.78,
-    "total_reviews": 6269,
+    "total_reviews": 6272,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -2221,7 +2632,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1070507758",
@@ -2234,8 +2645,8 @@
     "x": 127.1897332,
     "y": 37.5664362,
     "score": 4.83,
-    "reviews": 4354,
-    "blog_reviews": 1698,
+    "reviews": 4359,
+    "blog_reviews": 1722,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -2278,7 +2689,7 @@
    "rating": {
     "pooled": 4.83,
     "bayes": 4.82,
-    "total_reviews": 4388,
+    "total_reviews": 4393,
     "source": "네이버"
    },
    "nav": {
@@ -2397,219 +2808,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 6,
-   "verified_at": "2026-11-20"
-  },
-  {
-   "id": "naver-37568258",
-   "name": "그린플레이트 하남점",
-   "kind": "restaurant",
-   "naver": {
-    "place_id": "37568258",
-    "category": "한식",
-    "road_address": "덕풍동로 111-33 푸르지오시티 2층",
-    "x": 127.2081075,
-    "y": 37.5522169,
-    "score": 4.7,
-    "reviews": 8395,
-    "blog_reviews": 993,
-    "status": "영업 중",
-    "new_open": false,
-    "new_open_since": null,
-    "conveniences": [
-     "예약",
-     "단체 이용 가능",
-     "무선 인터넷",
-     "남/녀 화장실 구분",
-     "유아의자",
-     "대기공간",
-     "주차"
-    ],
-    "phone": "0507-1322-6602"
-   },
-   "kakao": {
-    "found": true,
-    "kakao_id": "27498083",
-    "kakao_url": "http://place.map.kakao.com/27498083",
-    "kakao_road_address": "경기 하남시 덕풍동로 111-33",
-    "rating": 4.5,
-    "review_count": 72,
-    "status": "Y",
-    "dist_m": 11,
-    "facility_icons": [
-     "예약가능"
-    ],
-    "store_infos": [
-     {
-      "title": "주차",
-      "summary": "건물 내 지하주차장 2시간 무료 주차 가능"
-     },
-     {
-      "title": "기타",
-      "summary": "화장실 남녀분리"
-     }
-    ],
-    "headline": "영업 중",
-    "phone": ""
-   },
-   "rating": {
-    "pooled": 4.7,
-    "bayes": 4.69,
-    "total_reviews": 8467,
-    "source": "네이버"
-   },
-   "nav": {
-    "app_navigation": "nmap://navigation?dlat=37.5522169&dlng=127.2081075&dname=%EA%B7%B8%EB%A6%B0%ED%94%8C%EB%A0%88%EC%9D%B4%ED%8A%B8%20%ED%95%98%EB%82%A8%EC%A0%90&appname=kr.familytrip.misa",
-    "app_route": "nmap://route/car?dlat=37.5522169&dlng=127.2081075&dname=%EA%B7%B8%EB%A6%B0%ED%94%8C%EB%A0%88%EC%9D%B4%ED%8A%B8%20%ED%95%98%EB%82%A8%EC%A0%90&appname=kr.familytrip.misa",
-    "app_place": "nmap://place?lat=37.5522169&lng=127.2081075&name=%EA%B7%B8%EB%A6%B0%ED%94%8C%EB%A0%88%EC%9D%B4%ED%8A%B8%20%ED%95%98%EB%82%A8%EC%A0%90&appname=kr.familytrip.misa",
-    "web_place": "https://map.naver.com/p/entry/place/37568258",
-    "mobile_place": "https://m.place.naver.com/place/37568258/home"
-   },
-   "drive": {
-    "min": 3.9,
-    "km": 2.63,
-    "method": "OSRM(교통 미반영)"
-   },
-   "walk": {
-    "min": 24.9,
-    "km": 1.87,
-    "method": "OSM foot"
-   },
-   "price": {
-    "est_meal_4p": null,
-    "menus_sample": []
-   },
-   "family": {
-    "mode_a": [
-     "아이동반",
-     "유아의자"
-    ],
-    "mode_b": {
-     "positive": [
-      {
-       "label": "넓고 여유",
-       "quote": "판이 보이고 좌측으로가면 나와요 하남풍산역 맛집 분위기 안으로 들어가면 생각보다 매장이 넓어요! 가운데 샐러드바가 크게 있고 주변으로 테이블이 배치되어 있는데 테이블 간격",
-       "src": "naver-blog-excerpt:https://m.blog.naver.com/life4343/224394672093",
-       "date": "2026.08.30."
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "매장이 넓어요! 가운데 샐러드바가 크게 있고 주변으로 테이블이 배치되어 있는데 테이블 간격도 답답하지 않았어요. 저희는 평일 저녁에 방문했는데 식사하고 계신 분들이 꽤 있",
-       "src": "naver-blog-excerpt:https://m.blog.naver.com/life4343/224394672093",
-       "date": "2026.08.30."
-      },
-      {
-       "label": "엘리베이터/1층/평지",
-       "quote": "제가 하단에 매장위치와 연락처를 첨부해 놓을테니 전화예약도 가능할 것 같아요~ 1층에 위치한 공차 매장과 연계되어 할인 이벤트도 보이네요. 매장이 넓고 실내가 깔끔해서 각",
-       "src": "naver-blog-excerpt:https://m.blog.naver.com/guini421/224364838805",
-       "date": "2026.08.01."
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "가능할 것 같아요~ 1층에 위치한 공차 매장과 연계되어 할인 이벤트도 보이네요. 매장이 넓고 실내가 깔끔해서 각종 모임이나 단체모임에도 괜찮은 것 같아요. 10년 전 하남",
-       "src": "naver-blog-excerpt:https://m.blog.naver.com/guini421/224364838805",
-       "date": "2026.08.01."
-      },
-      {
-       "label": "주차",
-       "quote": "건물 내 지하주차장 2시간 무료 주차 가능",
-       "src": "kakao-info:27498083",
-       "date": null
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "보이고 좌측으로가면 나와요 하남풍산역 맛집 분위기 ​ 안으로 들어가면 생각보다 매장이 넓어요! 가운데 샐러드바가 크게 있고 주변으로 테이블이 배치되어 있는데 테이블 간격",
-       "src": "naver-blog:https://m.blog.naver.com/life4343/224394672093",
-       "date": "2026.08.30."
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "매장이 넓어요! 가운데 샐러드바가 크게 있고 주변으로 테이블이 배치되어 있는데 테이블 간격도 답답하지 않았어요. ​ ​ 저희는 평일 저녁에 방문했는데 식사하고 계신 분들이",
-       "src": "naver-blog:https://m.blog.naver.com/life4343/224394672093",
-       "date": "2026.08.30."
-      },
-      {
-       "label": "엘리베이터/1층/평지",
-       "quote": "제가 하단에 매장위치와 연락처를 첨부해 놓을테니 전화예약도 가능할 것 같아요~ 1층에 위치한 공차 매장과 연계되어 할인 이벤트도 보이네요. ​ ​ 매장이 넓고 실내가 깔끔",
-       "src": "naver-blog:https://m.blog.naver.com/guini421/224364838805",
-       "date": "2026.08.01."
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "것 같아요~ 1층에 위치한 공차 매장과 연계되어 할인 이벤트도 보이네요. ​ ​ 매장이 넓고 실내가 깔끔해서 각종 모임이나 단체모임에도 괜찮은 것 같아요. 10년 전 하남",
-       "src": "naver-blog:https://m.blog.naver.com/guini421/224364838805",
-       "date": "2026.08.01."
-      }
-     ],
-     "negative": [],
-     "verdict": "확인 필요",
-     "unknown": [
-      "좌석 형태(입식/좌식)"
-     ],
-     "soft_food": false
-    },
-    "bath": []
-   },
-   "sources": {
-    "blogs": [
-     {
-      "url": "https://m.blog.naver.com/life4343/224394672093",
-      "title": "하남 샤브샤브 맛집 풍산동 그린플레이트 가성비 샐러드바 푸짐한 곳!",
-      "date": "2026.08.30.",
-      "days_ago": 27,
-      "author": "꾸꾸뿌뿌",
-      "chars": 2738,
-      "sponsored": false
-     },
-     {
-      "url": "https://m.blog.naver.com/guini421/224364838805",
-      "title": "40여가지의 다양한 샐러드바와 디저트까지 풀코스로 즐길 수 있는 하남 샤브샤브 맛집, 모임하기 좋은 그린플레이트",
-      "date": "2026.08.01.",
-      "days_ago": 56,
-      "author": "귀니",
-      "chars": 3422,
-      "sponsored": false
-     }
-    ],
-    "youtube": []
-   },
-   "scores": {
-    "total": 71.8,
-    "tier": "추천",
-    "breakdown": {
-     "reputation": 29.8,
-     "evidence": 18,
-     "family_fit": 14,
-     "practicality": 10
-    },
-    "detail": {
-     "rating_pts": 20,
-     "review_pts": 9.8,
-     "source_count": 2,
-     "mode_a": 6,
-     "mode_b": 8,
-     "bath_pts": 0,
-     "drive_pts": 8,
-     "cost_pts": 2
-    },
-    "gates": {
-     "pass": true,
-     "failed": []
-    }
-   },
-   "flags": [
-    "고평점(≥4.5)",
-    "휴관·휴무일 언급 — 가기 전 확인"
-   ],
-   "plan_notes": [
-    {
-     "label": "휴관·휴무일",
-     "quote": "16:30~17:30 라스트오더 20:00 매주 수요일 휴무 전화번호: 031-793-6602 ​ ​",
-     "src": "naver-blog:https://m.blog.naver.com/guini421/224364838805",
-     "date": "2026.08.01."
-    }
-   ],
-   "evidence_days_ago": 82,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1241322191",
@@ -2622,8 +2821,8 @@
     "x": 127.189629,
     "y": 37.5637641,
     "score": 4.88,
-    "reviews": 5145,
-    "blog_reviews": 944,
+    "reviews": 5174,
+    "blog_reviews": 946,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -2667,7 +2866,7 @@
    "rating": {
     "pooled": 4.88,
     "bayes": 4.87,
-    "total_reviews": 5145,
+    "total_reviews": 5174,
     "source": "네이버"
    },
    "nav": {
@@ -2778,8 +2977,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 73,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 80,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-36266336",
@@ -2792,8 +2991,8 @@
     "x": 127.2098905,
     "y": 37.5535897,
     "score": 4.61,
-    "reviews": 6935,
-    "blog_reviews": 1439,
+    "reviews": 6947,
+    "blog_reviews": 1435,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -2844,7 +3043,7 @@
    "rating": {
     "pooled": 4.61,
     "bayes": 4.6,
-    "total_reviews": 7125,
+    "total_reviews": 7137,
     "source": "네이버"
    },
    "nav": {
@@ -2980,8 +3179,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 200,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 207,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1054654907",
@@ -2994,8 +3193,8 @@
     "x": 127.1905133,
     "y": 37.5669532,
     "score": 4.89,
-    "reviews": 12907,
-    "blog_reviews": 17442,
+    "reviews": 12973,
+    "blog_reviews": 17468,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -3033,7 +3232,7 @@
    "rating": {
     "pooled": 4.89,
     "bayes": 4.88,
-    "total_reviews": 12962,
+    "total_reviews": 13028,
     "source": "네이버"
    },
    "nav": {
@@ -3138,7 +3337,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": null,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2066943442",
@@ -3151,8 +3350,8 @@
     "x": 127.1987399,
     "y": 37.5924652,
     "score": 4.92,
-    "reviews": 973,
-    "blog_reviews": 80,
+    "reviews": 1075,
+    "blog_reviews": 81,
     "status": "영업 중",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -3183,7 +3382,7 @@
    "rating": {
     "pooled": 4.92,
     "bayes": 4.9,
-    "total_reviews": 973,
+    "total_reviews": 1075,
     "source": "네이버"
    },
    "nav": {
@@ -3255,17 +3454,17 @@
     "youtube": []
    },
    "scores": {
-    "total": 69.5,
+    "total": 69.6,
     "tier": "조건부",
     "breakdown": {
-     "reputation": 32.5,
+     "reputation": 32.6,
      "evidence": 18,
      "family_fit": 9,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 25,
-     "review_pts": 7.5,
+     "review_pts": 7.6,
      "source_count": 2,
      "mode_a": 3,
      "mode_b": 6,
@@ -3284,8 +3483,8 @@
     "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 73,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 80,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-410878135",
@@ -3298,8 +3497,8 @@
     "x": 127.183153,
     "y": 37.5690009,
     "score": 4.86,
-    "reviews": 25387,
-    "blog_reviews": 1604,
+    "reviews": 25549,
+    "blog_reviews": 1608,
     "status": "곧 영업 시작",
     "new_open": false,
     "new_open_since": null,
@@ -3322,7 +3521,7 @@
     "kakao_url": "http://place.map.kakao.com/155987700",
     "kakao_road_address": "경기 하남시 미사강변북로30번길 65",
     "rating": 4.8,
-    "review_count": 614,
+    "review_count": 618,
     "status": "Y",
     "dist_m": 4,
     "facility_icons": [
@@ -3345,7 +3544,7 @@
    "rating": {
     "pooled": 4.86,
     "bayes": 4.86,
-    "total_reviews": 26001,
+    "total_reviews": 26167,
     "source": "네이버"
    },
    "nav": {
@@ -3457,8 +3656,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 96,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 103,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2018579107",
@@ -3471,8 +3670,8 @@
     "x": 127.1926798,
     "y": 37.5609913,
     "score": 4.93,
-    "reviews": 17258,
-    "blog_reviews": 344,
+    "reviews": 17335,
+    "blog_reviews": 352,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -3515,7 +3714,7 @@
    "rating": {
     "pooled": 4.93,
     "bayes": 4.93,
-    "total_reviews": 17280,
+    "total_reviews": 17357,
     "source": "네이버"
    },
    "nav": {
@@ -3710,8 +3909,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 88,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 95,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-35116432",
@@ -3724,8 +3923,8 @@
     "x": 127.2071759,
     "y": 37.5506506,
     "score": 4.86,
-    "reviews": 6808,
-    "blog_reviews": 1681,
+    "reviews": 6835,
+    "blog_reviews": 1685,
     "status": "영업 전",
     "new_open": false,
     "new_open_since": null,
@@ -3769,7 +3968,7 @@
    "rating": {
     "pooled": 4.86,
     "bayes": 4.85,
-    "total_reviews": 6894,
+    "total_reviews": 6921,
     "source": "네이버"
    },
    "nav": {
@@ -3923,8 +4122,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 88,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 95,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2083798498",
@@ -3937,8 +4136,8 @@
     "x": 127.1835712,
     "y": 37.5691368,
     "score": 4.97,
-    "reviews": 142,
-    "blog_reviews": 9,
+    "reviews": 155,
+    "blog_reviews": 10,
     "status": "영업 중",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -3976,8 +4175,8 @@
    },
    "rating": {
     "pooled": 4.97,
-    "bayes": 4.84,
-    "total_reviews": 144,
+    "bayes": 4.85,
+    "total_reviews": 157,
     "source": "네이버"
    },
    "nav": {
@@ -4057,17 +4256,17 @@
     "youtube": []
    },
    "scores": {
-    "total": 67.4,
+    "total": 67.5,
     "tier": "조건부",
     "breakdown": {
-     "reputation": 30.4,
+     "reputation": 30.5,
      "evidence": 18,
      "family_fit": 9,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 25,
-     "review_pts": 5.4,
+     "review_pts": 5.5,
      "source_count": 2,
      "mode_a": 9,
      "mode_b": 0,
@@ -4105,8 +4304,8 @@
      "date": "2026.09.05."
     }
    ],
-   "evidence_days_ago": 74,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 81,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-36932172",
@@ -4119,8 +4318,8 @@
     "x": 127.2090788,
     "y": 37.5548793,
     "score": 4.67,
-    "reviews": 14685,
-    "blog_reviews": 1133,
+    "reviews": 14722,
+    "blog_reviews": 1131,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -4165,7 +4364,7 @@
    "rating": {
     "pooled": 4.67,
     "bayes": 4.67,
-    "total_reviews": 14819,
+    "total_reviews": 14856,
     "source": "네이버"
    },
    "nav": {
@@ -4339,8 +4538,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 81,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 88,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2055355404",
@@ -4354,7 +4553,7 @@
     "y": 37.5669128,
     "score": 4.92,
     "reviews": 68,
-    "blog_reviews": 45,
+    "blog_reviews": 46,
     "status": "오늘 휴무",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -4520,8 +4719,8 @@
     "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 105,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 112,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1292936852",
@@ -4534,7 +4733,7 @@
     "x": 127.1917483,
     "y": 37.5613315,
     "score": 4.88,
-    "reviews": 8475,
+    "reviews": 8496,
     "blog_reviews": 537,
     "status": "영업 전",
     "new_open": false,
@@ -4581,7 +4780,7 @@
    "rating": {
     "pooled": 4.88,
     "bayes": 4.87,
-    "total_reviews": 8524,
+    "total_reviews": 8545,
     "source": "네이버"
    },
    "nav": {
@@ -4719,8 +4918,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 146,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 153,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1045452794",
@@ -4732,9 +4931,9 @@
     "road_address": "강변북로632번길 66 카페 뷰66 미호점",
     "x": 127.1760925,
     "y": 37.5873233,
-    "score": 4.66,
-    "reviews": 14429,
-    "blog_reviews": 1368,
+    "score": 4.67,
+    "reviews": 14465,
+    "blog_reviews": 1377,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -4775,9 +4974,9 @@
     "phone": "031-559-5550"
    },
    "rating": {
-    "pooled": 4.66,
-    "bayes": 4.66,
-    "total_reviews": 14520,
+    "pooled": 4.67,
+    "bayes": 4.67,
+    "total_reviews": 14556,
     "source": "네이버"
    },
    "nav": {
@@ -4896,7 +5095,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1544859838",
@@ -4909,8 +5108,8 @@
     "x": 127.1711802,
     "y": 37.5856158,
     "score": 4.79,
-    "reviews": 3607,
-    "blog_reviews": 1901,
+    "reviews": 3637,
+    "blog_reviews": 1905,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -4952,7 +5151,7 @@
    "rating": {
     "pooled": 4.79,
     "bayes": 4.77,
-    "total_reviews": 3655,
+    "total_reviews": 3685,
     "source": "네이버"
    },
    "nav": {
@@ -5057,8 +5256,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 78,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 85,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1339736890",
@@ -5070,9 +5269,9 @@
     "road_address": "강변북로632번길 7 1, 2층",
     "x": 127.1703955,
     "y": 37.5863789,
-    "score": 4.61,
-    "reviews": 5029,
-    "blog_reviews": 831,
+    "score": 4.62,
+    "reviews": 5050,
+    "blog_reviews": 830,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -5114,9 +5313,9 @@
     "phone": ""
    },
    "rating": {
-    "pooled": 4.61,
-    "bayes": 4.6,
-    "total_reviews": 5087,
+    "pooled": 4.62,
+    "bayes": 4.61,
+    "total_reviews": 5108,
     "source": "네이버"
    },
    "nav": {
@@ -5297,7 +5496,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 4,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1207307033",
@@ -5310,8 +5509,8 @@
     "x": 127.1898217,
     "y": 37.5629356,
     "score": 4.93,
-    "reviews": 1420,
-    "blog_reviews": 11386,
+    "reviews": 1428,
+    "blog_reviews": 11401,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -5354,7 +5553,7 @@
    "rating": {
     "pooled": 4.93,
     "bayes": 4.88,
-    "total_reviews": 1420,
+    "total_reviews": 1428,
     "source": "네이버"
    },
    "nav": {
@@ -5451,7 +5650,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": null,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1257268837",
@@ -5464,8 +5663,8 @@
     "x": 127.1895149,
     "y": 37.5633807,
     "score": null,
-    "reviews": 9389,
-    "blog_reviews": 1508,
+    "reviews": 9431,
+    "blog_reviews": 1509,
     "status": "영업 전",
     "new_open": false,
     "new_open_since": null,
@@ -5492,8 +5691,7 @@
     "dist_m": 1,
     "facility_icons": [
      "반려견동반",
-     "예약가능",
-     "포장가능"
+     "예약가능"
     ],
     "store_infos": [
      {
@@ -5511,7 +5709,7 @@
    "rating": {
     "pooled": 5.0,
     "bayes": 4.58,
-    "total_reviews": 9480,
+    "total_reviews": 9522,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -5638,8 +5836,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 75,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 82,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2027597810",
@@ -5652,8 +5850,8 @@
     "x": 127.1918814,
     "y": 37.562532,
     "score": 4.9,
-    "reviews": 1056,
-    "blog_reviews": 32,
+    "reviews": 1057,
+    "blog_reviews": 33,
     "status": "영업 중",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -5682,7 +5880,7 @@
    "rating": {
     "pooled": 4.9,
     "bayes": 4.88,
-    "total_reviews": 1059,
+    "total_reviews": 1060,
     "source": "네이버"
    },
    "nav": {
@@ -5785,8 +5983,8 @@
     "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 62,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 69,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1192492733",
@@ -5799,8 +5997,8 @@
     "x": 127.1922486,
     "y": 37.560894,
     "score": 4.91,
-    "reviews": 5102,
-    "blog_reviews": 580,
+    "reviews": 5129,
+    "blog_reviews": 585,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -5832,7 +6030,7 @@
    "rating": {
     "pooled": 4.91,
     "bayes": 4.9,
-    "total_reviews": 5102,
+    "total_reviews": 5129,
     "source": "네이버"
    },
    "nav": {
@@ -5935,8 +6133,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 184,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 191,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1961461592",
@@ -5949,8 +6147,8 @@
     "x": 127.1746004,
     "y": 37.5175308,
     "score": null,
-    "reviews": 17640,
-    "blog_reviews": 1093,
+    "reviews": 17753,
+    "blog_reviews": 1096,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -5994,7 +6192,7 @@
    "rating": {
     "pooled": 4.3,
     "bayes": 4.23,
-    "total_reviews": 17689,
+    "total_reviews": 17802,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -6171,7 +6369,7 @@
     }
    ],
    "evidence_days_ago": 1,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2075394572",
@@ -6184,7 +6382,7 @@
     "x": 127.2170825,
     "y": 37.5883291,
     "score": 4.97,
-    "reviews": 357,
+    "reviews": 370,
     "blog_reviews": 146,
     "status": "영업 전",
     "new_open": true,
@@ -6217,7 +6415,7 @@
    "rating": {
     "pooled": 4.97,
     "bayes": 4.91,
-    "total_reviews": 357,
+    "total_reviews": 370,
     "source": "네이버"
    },
    "nav": {
@@ -6340,7 +6538,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 1,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2007667269",
@@ -6353,7 +6551,7 @@
     "x": 127.1903466,
     "y": 37.558197,
     "score": 4.98,
-    "reviews": 215,
+    "reviews": 229,
     "blog_reviews": 12,
     "status": "영업 중",
     "new_open": true,
@@ -6387,8 +6585,8 @@
    },
    "rating": {
     "pooled": 4.98,
-    "bayes": 4.88,
-    "total_reviews": 215,
+    "bayes": 4.89,
+    "total_reviews": 229,
     "source": "네이버"
    },
    "nav": {
@@ -6457,17 +6655,17 @@
     "youtube": []
    },
    "scores": {
-    "total": 61.8,
+    "total": 61.9,
     "tier": "조건부",
     "breakdown": {
-     "reputation": 30.8,
+     "reputation": 30.9,
      "evidence": 18,
      "family_fit": 3,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 25,
-     "review_pts": 5.8,
+     "review_pts": 5.9,
      "source_count": 2,
      "mode_a": 0,
      "mode_b": 3,
@@ -6487,8 +6685,8 @@
     "부드러운 음식 메뉴 있음"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 72,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 79,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2072148452",
@@ -6500,9 +6698,9 @@
     "road_address": "상일로5길 8 2층",
     "x": 127.1725997,
     "y": 37.5491255,
-    "score": 4.97,
-    "reviews": 179,
-    "blog_reviews": 23,
+    "score": 4.98,
+    "reviews": 187,
+    "blog_reviews": 24,
     "status": "영업 전",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -6530,9 +6728,9 @@
     "phone": null
    },
    "rating": {
-    "pooled": 4.97,
-    "bayes": 4.86,
-    "total_reviews": 179,
+    "pooled": 4.98,
+    "bayes": 4.87,
+    "total_reviews": 187,
     "source": "네이버"
    },
    "nav": {
@@ -6621,17 +6819,17 @@
     "youtube": []
    },
    "scores": {
-    "total": 61.6,
+    "total": 61.7,
     "tier": "조건부",
     "breakdown": {
-     "reputation": 30.6,
+     "reputation": 30.7,
      "evidence": 18,
      "family_fit": 3,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 25,
-     "review_pts": 5.6,
+     "review_pts": 5.7,
      "source_count": 2,
      "mode_a": 3,
      "mode_b": 0,
@@ -6650,8 +6848,148 @@
     "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 65,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 72,
+   "verified_at": "2026-11-27"
+  },
+  {
+   "id": "naver-2068008143",
+   "name": "빵수당",
+   "kind": "cafe",
+   "naver": {
+    "place_id": "2068008143",
+    "category": "베이커리",
+    "road_address": "미사강변남로 45 124호",
+    "x": 127.1870556,
+    "y": 37.5602597,
+    "score": 4.89,
+    "reviews": 159,
+    "blog_reviews": 6,
+    "status": "오늘 휴무",
+    "new_open": true,
+    "new_open_since": "2026-09-26",
+    "conveniences": [
+     "포장",
+     "주차"
+    ],
+    "phone": "0507-1381-9531"
+   },
+   "kakao": {
+    "found": true,
+    "kakao_id": "881378180",
+    "kakao_url": "http://place.map.kakao.com/881378180",
+    "kakao_road_address": "경기 하남시 미사강변남로 45",
+    "rating": 4.7,
+    "review_count": 6,
+    "status": "Y",
+    "dist_m": 40,
+    "facility_icons": [],
+    "store_infos": [],
+    "headline": "영업 중",
+    "phone": "0507-1381-9531"
+   },
+   "rating": {
+    "pooled": 4.89,
+    "bayes": 4.78,
+    "total_reviews": 165,
+    "source": "네이버"
+   },
+   "nav": {
+    "app_navigation": "nmap://navigation?dlat=37.5602597&dlng=127.1870556&dname=%EB%B9%B5%EC%88%98%EB%8B%B9&appname=kr.familytrip.misa",
+    "app_route": "nmap://route/car?dlat=37.5602597&dlng=127.1870556&dname=%EB%B9%B5%EC%88%98%EB%8B%B9&appname=kr.familytrip.misa",
+    "app_place": "nmap://place?lat=37.5602597&lng=127.1870556&name=%EB%B9%B5%EC%88%98%EB%8B%B9&appname=kr.familytrip.misa",
+    "web_place": "https://map.naver.com/p/entry/place/2068008143",
+    "mobile_place": "https://m.place.naver.com/place/2068008143/home"
+   },
+   "drive": {
+    "min": 2.1,
+    "km": 0.9,
+    "method": "OSRM(교통 미반영)"
+   },
+   "walk": {
+    "min": 9.8,
+    "km": 0.74,
+    "method": "OSM foot"
+   },
+   "price": {
+    "est_meal_4p": null,
+    "menus_sample": []
+   },
+   "family": {
+    "mode_a": [],
+    "mode_b": {
+     "positive": [],
+     "negative": [],
+     "verdict": "확인 필요",
+     "unknown": [
+      "좌석 형태(입식/좌식)",
+      "층·계단·엘리베이터"
+     ],
+     "soft_food": false
+    },
+    "bath": []
+   },
+   "sources": {
+    "blogs": [
+     {
+      "url": "https://m.blog.naver.com/linil/224417569880",
+      "title": "[미사] 마늘바게뜨가 자꾸 생각나는 #빵수당",
+      "date": "6일 전",
+      "days_ago": 6,
+      "author": "하이제나",
+      "chars": 567,
+      "sponsored": false
+     },
+     {
+      "url": "https://m.blog.naver.com/jaenacon79/224412731239",
+      "title": "[하남/미사] 건강한 빵집 식사대용 사워도우 X 단호박감자 캉파뉴 맛집 담백해서 또 먹고싶다",
+      "date": "2026.09.15.",
+      "days_ago": 11,
+      "author": "myo",
+      "chars": 1620,
+      "sponsored": false
+     }
+    ],
+    "youtube": []
+   },
+   "scores": {
+    "total": 61.6,
+    "tier": "조건부",
+    "breakdown": {
+     "reputation": 30.6,
+     "evidence": 18,
+     "family_fit": 3,
+     "practicality": 10
+    },
+    "detail": {
+     "rating_pts": 25,
+     "review_pts": 5.6,
+     "source_count": 2,
+     "mode_a": 0,
+     "mode_b": 3,
+     "bath_pts": 0,
+     "drive_pts": 8,
+     "cost_pts": 2
+    },
+    "gates": {
+     "pass": true,
+     "failed": []
+    }
+   },
+   "flags": [
+    "고평점(≥4.5)",
+    "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요",
+    "휴관·휴무일 언급 — 가기 전 확인"
+   ],
+   "plan_notes": [
+    {
+     "label": "휴관·휴무일",
+     "quote": "해보려고 합니다! (협찬 X, 광고X) - 일요일 정기 휴무 - 월-토 10:00 - 20:00 (빵",
+     "src": "naver-blog-excerpt:https://m.blog.naver.com/harumalguem/224343576617",
+     "date": "2026.07.11."
+    }
+   ],
+   "evidence_days_ago": 139,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2014999980",
@@ -6664,8 +7002,8 @@
     "x": 127.1918768,
     "y": 37.5614202,
     "score": 4.9,
-    "reviews": 155,
-    "blog_reviews": 30,
+    "reviews": 161,
+    "blog_reviews": 34,
     "status": "영업 전",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -6694,7 +7032,7 @@
    "rating": {
     "pooled": 4.9,
     "bayes": 4.79,
-    "total_reviews": 155,
+    "total_reviews": 161,
     "source": "네이버"
    },
    "nav": {
@@ -6824,148 +7162,8 @@
      "date": "2026.09.10."
     }
    ],
-   "evidence_days_ago": 71,
-   "verified_at": "2026-11-20"
-  },
-  {
-   "id": "naver-2068008143",
-   "name": "빵수당",
-   "kind": "cafe",
-   "naver": {
-    "place_id": "2068008143",
-    "category": "베이커리",
-    "road_address": "미사강변남로 45 124호",
-    "x": 127.1870556,
-    "y": 37.5602597,
-    "score": 4.89,
-    "reviews": 144,
-    "blog_reviews": 5,
-    "status": "오늘 휴무",
-    "new_open": true,
-    "new_open_since": "2026-09-26",
-    "conveniences": [
-     "포장",
-     "주차"
-    ],
-    "phone": "0507-1381-9531"
-   },
-   "kakao": {
-    "found": true,
-    "kakao_id": "881378180",
-    "kakao_url": "http://place.map.kakao.com/881378180",
-    "kakao_road_address": "경기 하남시 미사강변남로 45",
-    "rating": 4.7,
-    "review_count": 6,
-    "status": "Y",
-    "dist_m": 40,
-    "facility_icons": [],
-    "store_infos": [],
-    "headline": "영업 중",
-    "phone": "0507-1381-9531"
-   },
-   "rating": {
-    "pooled": 4.89,
-    "bayes": 4.77,
-    "total_reviews": 150,
-    "source": "네이버"
-   },
-   "nav": {
-    "app_navigation": "nmap://navigation?dlat=37.5602597&dlng=127.1870556&dname=%EB%B9%B5%EC%88%98%EB%8B%B9&appname=kr.familytrip.misa",
-    "app_route": "nmap://route/car?dlat=37.5602597&dlng=127.1870556&dname=%EB%B9%B5%EC%88%98%EB%8B%B9&appname=kr.familytrip.misa",
-    "app_place": "nmap://place?lat=37.5602597&lng=127.1870556&name=%EB%B9%B5%EC%88%98%EB%8B%B9&appname=kr.familytrip.misa",
-    "web_place": "https://map.naver.com/p/entry/place/2068008143",
-    "mobile_place": "https://m.place.naver.com/place/2068008143/home"
-   },
-   "drive": {
-    "min": 2.1,
-    "km": 0.9,
-    "method": "OSRM(교통 미반영)"
-   },
-   "walk": {
-    "min": 9.8,
-    "km": 0.74,
-    "method": "OSM foot"
-   },
-   "price": {
-    "est_meal_4p": null,
-    "menus_sample": []
-   },
-   "family": {
-    "mode_a": [],
-    "mode_b": {
-     "positive": [],
-     "negative": [],
-     "verdict": "확인 필요",
-     "unknown": [
-      "좌석 형태(입식/좌식)",
-      "층·계단·엘리베이터"
-     ],
-     "soft_food": false
-    },
-    "bath": []
-   },
-   "sources": {
-    "blogs": [
-     {
-      "url": "https://m.blog.naver.com/linil/224417569880",
-      "title": "[미사] 마늘바게뜨가 자꾸 생각나는 #빵수당",
-      "date": "6일 전",
-      "days_ago": 6,
-      "author": "하이제나",
-      "chars": 567,
-      "sponsored": false
-     },
-     {
-      "url": "https://m.blog.naver.com/jaenacon79/224412731239",
-      "title": "[하남/미사] 건강한 빵집 식사대용 사워도우 X 단호박감자 캉파뉴 맛집 담백해서 또 먹고싶다",
-      "date": "2026.09.15.",
-      "days_ago": 11,
-      "author": "myo",
-      "chars": 1620,
-      "sponsored": false
-     }
-    ],
-    "youtube": []
-   },
-   "scores": {
-    "total": 61.4,
-    "tier": "조건부",
-    "breakdown": {
-     "reputation": 30.4,
-     "evidence": 18,
-     "family_fit": 3,
-     "practicality": 10
-    },
-    "detail": {
-     "rating_pts": 25,
-     "review_pts": 5.4,
-     "source_count": 2,
-     "mode_a": 0,
-     "mode_b": 3,
-     "bath_pts": 0,
-     "drive_pts": 8,
-     "cost_pts": 2
-    },
-    "gates": {
-     "pass": true,
-     "failed": []
-    }
-   },
-   "flags": [
-    "고평점(≥4.5)",
-    "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요",
-    "휴관·휴무일 언급 — 가기 전 확인"
-   ],
-   "plan_notes": [
-    {
-     "label": "휴관·휴무일",
-     "quote": "해보려고 합니다! (협찬 X, 광고X) - 일요일 정기 휴무 - 월-토 10:00 - 20:00 (빵",
-     "src": "naver-blog-excerpt:https://m.blog.naver.com/harumalguem/224343576617",
-     "date": "2026.07.11."
-    }
-   ],
-   "evidence_days_ago": 132,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 78,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2011414401",
@@ -6977,9 +7175,9 @@
     "road_address": "조정대로 150 아이테코 지하1층 RB121호",
     "x": 127.1946825,
     "y": 37.5535298,
-    "score": 4.87,
-    "reviews": 49,
-    "blog_reviews": 25,
+    "score": 4.85,
+    "reviews": 50,
+    "blog_reviews": 28,
     "status": "오늘 휴무",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -7019,9 +7217,9 @@
     "phone": ""
    },
    "rating": {
-    "pooled": 4.87,
-    "bayes": 4.62,
-    "total_reviews": 51,
+    "pooled": 4.85,
+    "bayes": 4.61,
+    "total_reviews": 52,
     "source": "네이버"
    },
    "nav": {
@@ -7163,8 +7361,8 @@
      "date": "2026.09.12."
     }
    ],
-   "evidence_days_ago": 69,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 76,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1073361856",
@@ -7177,7 +7375,7 @@
     "x": 127.1901817,
     "y": 37.5644627,
     "score": null,
-    "reviews": 3615,
+    "reviews": 3631,
     "blog_reviews": 1593,
     "status": "영업 전",
     "new_open": false,
@@ -7222,7 +7420,7 @@
    "rating": {
     "pooled": 4.6,
     "bayes": 4.25,
-    "total_reviews": 3628,
+    "total_reviews": 3644,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -7365,8 +7563,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 121,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 128,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2051835234",
@@ -7379,8 +7577,8 @@
     "x": 127.2144211,
     "y": 37.5420957,
     "score": 4.96,
-    "reviews": 71,
-    "blog_reviews": 4,
+    "reviews": 73,
+    "blog_reviews": 5,
     "status": "영업 전",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -7410,8 +7608,8 @@
    },
    "rating": {
     "pooled": 4.96,
-    "bayes": 4.73,
-    "total_reviews": 71,
+    "bayes": 4.74,
+    "total_reviews": 73,
     "source": "네이버"
    },
    "nav": {
@@ -7486,17 +7684,17 @@
     "youtube": []
    },
    "scores": {
-    "total": 60.6,
+    "total": 60.7,
     "tier": "조건부",
     "breakdown": {
-     "reputation": 29.6,
+     "reputation": 29.7,
      "evidence": 18,
      "family_fit": 3,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 25,
-     "review_pts": 4.6,
+     "review_pts": 4.7,
      "source_count": 2,
      "mode_a": 0,
      "mode_b": 3,
@@ -7522,8 +7720,8 @@
      "date": "2026.08.31."
     }
    ],
-   "evidence_days_ago": 81,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 88,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2075545048",
@@ -7535,9 +7733,9 @@
     "road_address": "미사대로 520 D동 2층 253호, 254호",
     "x": 127.2045806,
     "y": 37.5588656,
-    "score": 4.93,
-    "reviews": 51,
-    "blog_reviews": 8,
+    "score": 4.94,
+    "reviews": 59,
+    "blog_reviews": 14,
     "status": "오늘 휴무",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -7568,9 +7766,9 @@
     "phone": null
    },
    "rating": {
-    "pooled": 4.93,
-    "bayes": 4.66,
-    "total_reviews": 51,
+    "pooled": 4.94,
+    "bayes": 4.69,
+    "total_reviews": 59,
     "source": "네이버"
    },
    "nav": {
@@ -7645,17 +7843,17 @@
     "youtube": []
    },
    "scores": {
-    "total": 57.3,
+    "total": 57.4,
     "tier": "조건부",
     "breakdown": {
-     "reputation": 24.3,
+     "reputation": 24.4,
      "evidence": 18,
      "family_fit": 5,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 20,
-     "review_pts": 4.3,
+     "review_pts": 4.4,
      "source_count": 2,
      "mode_a": 0,
      "mode_b": 5,
@@ -7675,7 +7873,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-822843515",
@@ -7688,8 +7886,8 @@
     "x": 127.183415,
     "y": 37.5696117,
     "score": null,
-    "reviews": 5543,
-    "blog_reviews": 142,
+    "reviews": 5542,
+    "blog_reviews": 143,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -7722,7 +7920,7 @@
    "rating": {
     "pooled": 4.6,
     "bayes": 4.31,
-    "total_reviews": 5579,
+    "total_reviews": 5578,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -7828,8 +8026,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 397,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 404,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1450872159",
@@ -7842,8 +8040,8 @@
     "x": 127.1814655,
     "y": 37.5700154,
     "score": null,
-    "reviews": 1391,
-    "blog_reviews": 3655,
+    "reviews": 1390,
+    "blog_reviews": 3653,
     "status": "곧 영업 시작",
     "new_open": false,
     "new_open_since": null,
@@ -7884,7 +8082,7 @@
    "rating": {
     "pooled": 4.7,
     "bayes": 4.36,
-    "total_reviews": 1437,
+    "total_reviews": 1436,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -8021,8 +8219,8 @@
      "date": "2025.04.02."
     }
    ],
-   "evidence_days_ago": 566,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 573,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2061189359",
@@ -8035,7 +8233,7 @@
     "x": 127.1946778,
     "y": 37.5630551,
     "score": 4.99,
-    "reviews": 397,
+    "reviews": 410,
     "blog_reviews": 3,
     "status": "영업 중",
     "new_open": true,
@@ -8067,8 +8265,8 @@
    },
    "rating": {
     "pooled": 4.99,
-    "bayes": 4.93,
-    "total_reviews": 397,
+    "bayes": 4.94,
+    "total_reviews": 410,
     "source": "네이버"
    },
    "nav": {
@@ -8164,8 +8362,8 @@
     "부드러운 음식 메뉴 있음"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 66,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 73,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2001657224",
@@ -8178,8 +8376,8 @@
     "x": 127.1644592,
     "y": 37.5567657,
     "score": 4.88,
-    "reviews": 337,
-    "blog_reviews": 2,
+    "reviews": 338,
+    "blog_reviews": 3,
     "status": "영업 중",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -8210,7 +8408,7 @@
    "rating": {
     "pooled": 4.88,
     "bayes": 4.82,
-    "total_reviews": 338,
+    "total_reviews": 339,
     "source": "네이버"
    },
    "nav": {
@@ -8292,7 +8490,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": null,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1483001910",
@@ -8305,8 +8503,8 @@
     "x": 127.1934202,
     "y": 37.5633999,
     "score": null,
-    "reviews": 4680,
-    "blog_reviews": 1580,
+    "reviews": 4701,
+    "blog_reviews": 1583,
     "status": "곧 영업 시작",
     "new_open": false,
     "new_open_since": null,
@@ -8339,7 +8537,7 @@
    "rating": {
     "pooled": 4.9,
     "bayes": 4.39,
-    "total_reviews": 4718,
+    "total_reviews": 4739,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -8464,8 +8662,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 80,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 87,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2089257808",
@@ -8478,7 +8676,7 @@
     "x": 127.2083815,
     "y": 37.5516942,
     "score": 4.95,
-    "reviews": 219,
+    "reviews": 226,
     "blog_reviews": 4,
     "status": "영업 전",
     "new_open": true,
@@ -8508,7 +8706,7 @@
    "rating": {
     "pooled": 4.95,
     "bayes": 4.86,
-    "total_reviews": 219,
+    "total_reviews": 226,
     "source": "네이버"
    },
    "nav": {
@@ -8591,7 +8789,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": null,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1650589759",
@@ -8603,8 +8801,8 @@
     "road_address": "미사강변동로 85 1층 120호 미사국수우동집",
     "x": 127.192666,
     "y": 37.5626403,
-    "score": 4.45,
-    "reviews": 5530,
+    "score": 4.46,
+    "reviews": 5537,
     "blog_reviews": 258,
     "status": "오늘 휴무",
     "new_open": false,
@@ -8645,9 +8843,9 @@
     "phone": "031-795-1189"
    },
    "rating": {
-    "pooled": 4.45,
-    "bayes": 4.45,
-    "total_reviews": 5568,
+    "pooled": 4.46,
+    "bayes": 4.46,
+    "total_reviews": 5575,
     "source": "네이버"
    },
    "nav": {
@@ -8745,8 +8943,8 @@
     "부드러운 음식 메뉴 있음"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 489,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 496,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-12056876",
@@ -8759,8 +8957,8 @@
     "x": 127.1715759,
     "y": 37.5855983,
     "score": null,
-    "reviews": 4079,
-    "blog_reviews": 1513,
+    "reviews": 4080,
+    "blog_reviews": 1518,
     "status": "곧 영업 시작",
     "new_open": false,
     "new_open_since": null,
@@ -8798,7 +8996,7 @@
    "rating": {
     "pooled": 4.5,
     "bayes": 4.39,
-    "total_reviews": 4251,
+    "total_reviews": 4252,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -8921,8 +9119,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 66,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 73,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-34443024",
@@ -8936,7 +9134,7 @@
     "y": 37.5486583,
     "score": null,
     "reviews": 3112,
-    "blog_reviews": 2532,
+    "blog_reviews": 2533,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -9105,8 +9303,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 174,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 181,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-38222862",
@@ -9119,8 +9317,8 @@
     "x": 127.1987428,
     "y": 37.5650019,
     "score": null,
-    "reviews": 4716,
-    "blog_reviews": 567,
+    "reviews": 4717,
+    "blog_reviews": 566,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -9165,7 +9363,7 @@
    "rating": {
     "pooled": null,
     "bayes": null,
-    "total_reviews": 4716,
+    "total_reviews": 4717,
     "source": null
    },
    "nav": {
@@ -9332,8 +9530,8 @@
     "별점 없음(네이버·카카오 모두)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 155,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 162,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1028388645",
@@ -9346,8 +9544,8 @@
     "x": 127.2085414,
     "y": 37.5543544,
     "score": null,
-    "reviews": 9088,
-    "blog_reviews": 1501,
+    "reviews": 9199,
+    "blog_reviews": 1512,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -9387,7 +9585,7 @@
    "rating": {
     "pooled": 4.3,
     "bayes": 4.24,
-    "total_reviews": 9143,
+    "total_reviews": 9254,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -9538,7 +9736,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 5,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1926712732",
@@ -9551,8 +9749,8 @@
     "x": 127.1882122,
     "y": 37.5216582,
     "score": null,
-    "reviews": 6657,
-    "blog_reviews": 1143,
+    "reviews": 6656,
+    "blog_reviews": 1144,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -9598,7 +9796,7 @@
    "rating": {
     "pooled": 4.3,
     "bayes": 4.24,
-    "total_reviews": 6716,
+    "total_reviews": 6715,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -9725,207 +9923,8 @@
     "네이버 별점 없음 → 카카오(+0.8 보정), 기준 4.0로 완화"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 96,
-   "verified_at": "2026-11-20"
-  },
-  {
-   "id": "naver-1083885273",
-   "name": "뽕사부 미사점",
-   "kind": "restaurant",
-   "naver": {
-    "place_id": "1083885273",
-    "category": "중식당",
-    "road_address": "미사대로 572 1층",
-    "x": 127.2083497,
-    "y": 37.5556647,
-    "score": null,
-    "reviews": 5258,
-    "blog_reviews": 2062,
-    "status": "영업 중",
-    "new_open": false,
-    "new_open_since": null,
-    "conveniences": [
-     "단체 이용 가능",
-     "포장",
-     "배달",
-     "예약",
-     "무선 인터넷",
-     "남/녀 화장실 구분",
-     "유아의자",
-     "주차"
-    ],
-    "phone": "0507-1484-5203"
-   },
-   "kakao": {
-    "found": true,
-    "kakao_id": "1748447998",
-    "kakao_url": "http://place.map.kakao.com/1748447998",
-    "kakao_road_address": "경기 하남시 미사대로 572",
-    "rating": 3.0,
-    "review_count": 49,
-    "status": "Y",
-    "dist_m": 11,
-    "facility_icons": [
-     "주차가능",
-     "예약가능",
-     "포장가능",
-     "배달가능"
-    ],
-    "store_infos": [
-     {
-      "title": "기타",
-      "summary": "화장실 남녀분리, 매장 내 화장실"
-     }
-    ],
-    "headline": "영업 중",
-    "phone": "031-796-5200"
-   },
-   "rating": {
-    "pooled": 3.8,
-    "bayes": 4.07,
-    "total_reviews": 5307,
-    "source": "카카오(+0.8 보정)"
-   },
-   "nav": {
-    "app_navigation": "nmap://navigation?dlat=37.5556647&dlng=127.2083497&dname=%EB%BD%95%EC%82%AC%EB%B6%80%20%EB%AF%B8%EC%82%AC%EC%A0%90&appname=kr.familytrip.misa",
-    "app_route": "nmap://route/car?dlat=37.5556647&dlng=127.2083497&dname=%EB%BD%95%EC%82%AC%EB%B6%80%20%EB%AF%B8%EC%82%AC%EC%A0%90&appname=kr.familytrip.misa",
-    "app_place": "nmap://place?lat=37.5556647&lng=127.2083497&name=%EB%BD%95%EC%82%AC%EB%B6%80%20%EB%AF%B8%EC%82%AC%EC%A0%90&appname=kr.familytrip.misa",
-    "web_place": "https://map.naver.com/p/entry/place/1083885273",
-    "mobile_place": "https://m.place.naver.com/place/1083885273/home"
-   },
-   "drive": {
-    "min": 3.1,
-    "km": 2.42,
-    "method": "OSRM(교통 미반영)"
-   },
-   "walk": {
-    "min": 25.4,
-    "km": 1.91,
-    "method": "OSM foot"
-   },
-   "price": {
-    "est_meal_4p": null,
-    "menus_sample": []
-   },
-   "family": {
-    "mode_a": [
-     "아이동반",
-     "유아의자"
-    ],
-    "mode_b": {
-     "positive": [
-      {
-       "label": "주차",
-       "quote": "해 봐요! 영업시간 및 위치정보 가족 외식이나 단체 모임에도 적합한 넓은 매장과 주차 공간을 가진 24시간 중식당 주차는 옆에 공가게국밥이랑 같이 쓰기 때문에 넓습니다!",
-       "src": "naver-blog-excerpt:https://m.blog.naver.com/anmats/224411785076",
-       "date": "2026.09.16."
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "녀와서 포스팅해 봐요! 영업시간 및 위치정보 가족 외식이나 단체 모임에도 적합한 넓은 매장과 주차 공간을 가진 24시간 중식당 주차는 옆에 공가게국밥이랑 같이 쓰기 때문에",
-       "src": "naver-blog-excerpt:https://m.blog.naver.com/anmats/224411785076",
-       "date": "2026.09.16."
-      },
-      {
-       "label": "주차",
-       "quote": "미사점 경기 하남시 덕풍동 26-12 (미사대로 572) 031-796-5200 주차 가능 P.S. 수행 전 '일피노'에서 찍은 S90 B6 사진들입니다. 5.1미터에 달",
-       "src": "naver-blog-excerpt:https://m.cafe.naver.com/bimmerwerks/952731?query=%EB%B9%84%EB%A8%B8%EB%B2%A0%EB%A5%B4%ED%81%AC%20BMW%20%EB%8F%99%ED%98%B8%ED%9A%8C",
-       "date": "2024.05.31."
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "맛집 뽕사부는 짬뽕으로 이름이 알려진 중식 프랜차이즈인데요 미사점은 그중에서도 매장 크기가 크고 넉넉한 편이에요. 무엇보다 주차가 널널하고 24시간 영업하는게 마음에",
-       "src": "naver-blog-excerpt:https://m.blog.naver.com/luvsjy850/224400752562",
-       "date": "2026.09.06."
-      },
-      {
-       "label": "화장실 가까움",
-       "quote": "화장실 남녀분리, 매장 내 화장실",
-       "src": "kakao-info:1748447998",
-       "date": null
-      },
-      {
-       "label": "주차",
-       "quote": "해 봐요! 영업시간 및 위치정보 가족 외식이나 단체 모임에도 적합한 넓은 매장과 주차 공간을 가진 24시간 중식당 뽕사부 미사점 경기도 하남시 미사대로 572 1층 주차는",
-       "src": "naver-blog:https://m.blog.naver.com/anmats/224411785076",
-       "date": "2026.09.16."
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "녀와서 포스팅해 봐요! 영업시간 및 위치정보 가족 외식이나 단체 모임에도 적합한 넓은 매장과 주차 공간을 가진 24시간 중식당 뽕사부 미사점 경기도 하남시 미사대로 572",
-       "src": "naver-blog:https://m.blog.naver.com/anmats/224411785076",
-       "date": "2026.09.16."
-      },
-      {
-       "label": "넓고 여유",
-       "quote": "맛집 뽕사부는 짬뽕으로 이름이 알려진 중식 프랜차이즈인데요 미사점은 그중에서도 매장 크기가 크고 넉넉한 편이에요. 무엇보다 주차가 널널하고 24시간 영업하는게 마음에",
-       "src": "naver-blog:https://m.blog.naver.com/luvsjy850/224400752562",
-       "date": "2026.09.06."
-      }
-     ],
-     "negative": [],
-     "verdict": "확인 필요",
-     "unknown": [
-      "좌석 형태(입식/좌식)",
-      "층·계단·엘리베이터"
-     ],
-     "soft_food": false
-    },
-    "bath": []
-   },
-   "sources": {
-    "blogs": [
-     {
-      "url": "https://m.blog.naver.com/anmats/224411785076",
-      "title": "&lt;경기 하남&gt;&#39;뽕사부 미사점&#39; 주차도 편한 24시간 중식 맛집인데 소주가 3천원..?!쯔양이 먹은 맛집 중식당",
-      "date": "2026.09.16.",
-      "days_ago": 10,
-      "author": "안주소",
-      "chars": 1770,
-      "sponsored": false
-     },
-     {
-      "url": "https://m.blog.naver.com/luvsjy850/224400752562",
-      "title": "하남 미사 맛집 뽕사부 짬뽕 : 24시간 언제나 짬뽕을 먹을 수 있어요",
-      "date": "2026.09.06.",
-      "days_ago": 20,
-      "author": "지롱",
-      "chars": 1492,
-      "sponsored": false
-     }
-    ],
-    "youtube": []
-   },
-   "scores": {
-    "total": 49.3,
-    "tier": "근거부족",
-    "breakdown": {
-     "reputation": 9.3,
-     "evidence": 18,
-     "family_fit": 12,
-     "practicality": 10
-    },
-    "detail": {
-     "rating_pts": 0,
-     "review_pts": 9.3,
-     "source_count": 2,
-     "mode_a": 6,
-     "mode_b": 6,
-     "bath_pts": 0,
-     "drive_pts": 8,
-     "cost_pts": 2
-    },
-    "gates": {
-     "pass": true,
-     "failed": []
-    }
-   },
-   "flags": [
-    "네이버 별점 없음 → 카카오(+0.8 보정), 기준 4.0로 완화"
-   ],
-   "plan_notes": [],
-   "evidence_days_ago": 65,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 103,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-13330268",
@@ -9938,8 +9937,8 @@
     "x": 127.2109484,
     "y": 37.5533051,
     "score": null,
-    "reviews": 5659,
-    "blog_reviews": 3436,
+    "reviews": 5661,
+    "blog_reviews": 3432,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -9969,7 +9968,7 @@
    "rating": {
     "pooled": 5.0,
     "bayes": 4.22,
-    "total_reviews": 5662,
+    "total_reviews": 5664,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -10098,8 +10097,8 @@
     "웨이팅 언급(오래 서 있기 부담)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 94,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 101,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2094664339",
@@ -10112,8 +10111,8 @@
     "x": 127.2014249,
     "y": 37.560866,
     "score": null,
-    "reviews": 6253,
-    "blog_reviews": 460,
+    "reviews": 6376,
+    "blog_reviews": 468,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -10153,7 +10152,7 @@
    "rating": {
     "pooled": 3.9,
     "bayes": 4.13,
-    "total_reviews": 6281,
+    "total_reviews": 6404,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -10308,7 +10307,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2092840673",
@@ -10321,8 +10320,8 @@
     "x": 127.1846913,
     "y": 37.5517709,
     "score": 4.98,
-    "reviews": 117,
-    "blog_reviews": 1,
+    "reviews": 120,
+    "blog_reviews": 2,
     "status": "오늘 휴무",
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -10352,7 +10351,7 @@
    "rating": {
     "pooled": 4.98,
     "bayes": 4.82,
-    "total_reviews": 117,
+    "total_reviews": 120,
     "source": "네이버"
    },
    "nav": {
@@ -10426,7 +10425,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": null,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2017576235",
@@ -10439,7 +10438,7 @@
     "x": 127.1882786,
     "y": 37.556843,
     "score": 4.93,
-    "reviews": 73,
+    "reviews": 77,
     "blog_reviews": 2,
     "status": "영업 중",
     "new_open": true,
@@ -10468,8 +10467,8 @@
    },
    "rating": {
     "pooled": 4.93,
-    "bayes": 4.72,
-    "total_reviews": 75,
+    "bayes": 4.73,
+    "total_reviews": 79,
     "source": "네이버"
    },
    "nav": {
@@ -10512,17 +10511,17 @@
     "youtube": []
    },
    "scores": {
-    "total": 42.7,
+    "total": 42.8,
     "tier": "근거부족",
     "breakdown": {
-     "reputation": 29.7,
+     "reputation": 29.8,
      "evidence": 0.0,
      "family_fit": 3,
      "practicality": 10
     },
     "detail": {
      "rating_pts": 25,
-     "review_pts": 4.7,
+     "review_pts": 4.8,
      "source_count": 0,
      "mode_a": 0,
      "mode_b": 3,
@@ -10543,7 +10542,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": null,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1268607672",
@@ -10556,8 +10555,8 @@
     "x": 127.2088551,
     "y": 37.5541059,
     "score": null,
-    "reviews": 877,
-    "blog_reviews": 14625,
+    "reviews": 882,
+    "blog_reviews": 14626,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -10588,7 +10587,7 @@
    "rating": {
     "pooled": null,
     "bayes": null,
-    "total_reviews": 877,
+    "total_reviews": 882,
     "source": null
    },
    "nav": {
@@ -10705,8 +10704,8 @@
     "카카오 교차검증 실패(확인 필요)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 84,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 91,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1491718614",
@@ -10940,7 +10939,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 5,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-35720246",
@@ -10953,8 +10952,8 @@
     "x": 127.1930366,
     "y": 37.5509999,
     "score": null,
-    "reviews": 5192,
-    "blog_reviews": 495,
+    "reviews": 5221,
+    "blog_reviews": 497,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -10998,7 +10997,7 @@
    "rating": {
     "pooled": null,
     "bayes": null,
-    "total_reviews": 5192,
+    "total_reviews": 5221,
     "source": null
    },
    "nav": {
@@ -11112,8 +11111,8 @@
     "별점 없음(네이버·카카오 모두)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 289,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 296,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-2074444187",
@@ -11126,7 +11125,7 @@
     "x": 127.1899641,
     "y": 37.5625865,
     "score": 5,
-    "reviews": 40,
+    "reviews": 41,
     "blog_reviews": 0,
     "status": "영업 중",
     "new_open": true,
@@ -11157,7 +11156,7 @@
    "rating": {
     "pooled": 5,
     "bayes": 4.66,
-    "total_reviews": 42,
+    "total_reviews": 43,
     "source": "네이버"
    },
    "nav": {
@@ -11230,7 +11229,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": null,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1384451031",
@@ -11243,8 +11242,8 @@
     "x": 127.1696676,
     "y": 37.5858914,
     "score": null,
-    "reviews": 5102,
-    "blog_reviews": 620,
+    "reviews": 5101,
+    "blog_reviews": 626,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -11286,7 +11285,7 @@
    "rating": {
     "pooled": 3.4,
     "bayes": 3.9,
-    "total_reviews": 5161,
+    "total_reviews": 5160,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -11425,8 +11424,8 @@
     "네이버 별점 없음 → 카카오(+0.8 보정), 기준 4.0로 완화"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 143,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 150,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1469586789",
@@ -11439,7 +11438,7 @@
     "x": 127.1996908,
     "y": 37.5635547,
     "score": null,
-    "reviews": 2744,
+    "reviews": 2743,
     "blog_reviews": 4559,
     "status": "영업 중",
     "new_open": false,
@@ -11478,7 +11477,7 @@
    "rating": {
     "pooled": 3.2,
     "bayes": 3.7,
-    "total_reviews": 2844,
+    "total_reviews": 2843,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -11620,8 +11619,8 @@
     "네이버 별점 없음 → 카카오(+0.8 보정), 기준 4.0로 완화"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 189,
-   "verified_at": "2026-11-20"
+   "evidence_days_ago": 196,
+   "verified_at": "2026-11-27"
   },
   {
    "id": "naver-1339025515",
@@ -11634,7 +11633,7 @@
     "x": 127.203493,
     "y": 37.5678576,
     "score": null,
-    "reviews": 4515,
+    "reviews": 4521,
     "blog_reviews": 1190,
     "status": "영업 중",
     "new_open": false,
@@ -11679,7 +11678,7 @@
    "rating": {
     "pooled": 2.9,
     "bayes": 3.59,
-    "total_reviews": 4604,
+    "total_reviews": 4610,
     "source": "카카오(+0.8 보정)"
    },
    "nav": {
@@ -11842,7 +11841,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-11-20"
+   "verified_at": "2026-11-27"
   }
  ]
 }
