@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27 05:02",
+ "generated": "2026-12-04 11:39",
  "scope": "camping",
  "places": [
   {
@@ -13,8 +13,8 @@
     "x": 127.2039756,
     "y": 37.5754092,
     "score": 4.97,
-    "reviews": 2666,
-    "blog_reviews": 424,
+    "reviews": 2679,
+    "blog_reviews": 435,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -48,7 +48,7 @@
    "rating": {
     "pooled": 4.97,
     "bayes": 4.94,
-    "total_reviews": 2673,
+    "total_reviews": 2686,
     "source": "네이버"
    },
    "nav": {
@@ -243,8 +243,8 @@
     "🚿 화장실·샤워실 청결 언급"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 76,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 83,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1205002942",
@@ -257,8 +257,8 @@
     "x": 127.5396739,
     "y": 37.7672092,
     "score": 4.95,
-    "reviews": 4360,
-    "blog_reviews": 2123,
+    "reviews": 4414,
+    "blog_reviews": 2122,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -292,7 +292,7 @@
    "rating": {
     "pooled": 4.95,
     "bayes": 4.93,
-    "total_reviews": 4381,
+    "total_reviews": 4435,
     "source": "네이버"
    },
    "nav": {
@@ -459,7 +459,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-11-27"
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1779393568",
@@ -472,8 +472,8 @@
     "x": 127.3778758,
     "y": 37.7698305,
     "score": 4.97,
-    "reviews": 8566,
-    "blog_reviews": 406,
+    "reviews": 8587,
+    "blog_reviews": 408,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -506,7 +506,7 @@
    "rating": {
     "pooled": 4.97,
     "bayes": 4.96,
-    "total_reviews": 8578,
+    "total_reviews": 8599,
     "source": "네이버"
    },
    "nav": {
@@ -674,8 +674,8 @@
     "🚿 화장실·샤워실 청결 언급"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 261,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 268,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1841805582",
@@ -688,7 +688,7 @@
     "x": 127.1310079,
     "y": 37.6363024,
     "score": 4.81,
-    "reviews": 3871,
+    "reviews": 3895,
     "blog_reviews": 431,
     "status": null,
     "new_open": false,
@@ -715,7 +715,7 @@
    "rating": {
     "pooled": 4.81,
     "bayes": 4.79,
-    "total_reviews": 3871,
+    "total_reviews": 3895,
     "source": "네이버"
    },
    "nav": {
@@ -850,8 +850,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 145,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 152,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1861819247",
@@ -864,8 +864,8 @@
     "x": 127.3467722,
     "y": 37.89905,
     "score": 4.96,
-    "reviews": 3841,
-    "blog_reviews": 915,
+    "reviews": 3865,
+    "blog_reviews": 906,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -899,7 +899,7 @@
    "rating": {
     "pooled": 4.96,
     "bayes": 4.94,
-    "total_reviews": 3850,
+    "total_reviews": 3874,
     "source": "네이버"
    },
    "nav": {
@@ -1088,8 +1088,8 @@
     "차량 58분(선호 50분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 109,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 116,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-37471628",
@@ -1101,9 +1101,9 @@
     "road_address": "경기 가평군 상면 수목원로386번길 48-65",
     "x": 127.3484631,
     "y": 37.7471675,
-    "score": 4.61,
-    "reviews": 1962,
-    "blog_reviews": 808,
+    "score": 4.62,
+    "reviews": 1964,
+    "blog_reviews": 809,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -1134,9 +1134,9 @@
     "phone": ""
    },
    "rating": {
-    "pooled": 4.61,
-    "bayes": 4.59,
-    "total_reviews": 1984,
+    "pooled": 4.62,
+    "bayes": 4.6,
+    "total_reviews": 1986,
     "source": "네이버"
    },
    "nav": {
@@ -1354,7 +1354,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 2,
-   "verified_at": "2026-11-27"
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-38010414",
@@ -1367,8 +1367,8 @@
     "x": 127.4704171,
     "y": 37.6834684,
     "score": 4.61,
-    "reviews": 5610,
-    "blog_reviews": 430,
+    "reviews": 5586,
+    "blog_reviews": 435,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -1394,7 +1394,7 @@
    "rating": {
     "pooled": 4.61,
     "bayes": 4.6,
-    "total_reviews": 5610,
+    "total_reviews": 5586,
     "source": "네이버"
    },
    "nav": {
@@ -1533,7 +1533,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-11-27"
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1973246258",
@@ -1546,8 +1546,8 @@
     "x": 126.9800313,
     "y": 37.7349975,
     "score": 4.84,
-    "reviews": 15969,
-    "blog_reviews": 1154,
+    "reviews": 16128,
+    "blog_reviews": 1158,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -1573,7 +1573,7 @@
    "rating": {
     "pooled": 4.84,
     "bayes": 4.84,
-    "total_reviews": 15969,
+    "total_reviews": 16128,
     "source": "네이버"
    },
    "nav": {
@@ -1762,8 +1762,8 @@
      "date": "2026.08.16."
     }
    ],
-   "evidence_days_ago": 79,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 86,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1358507181",
@@ -1776,8 +1776,8 @@
     "x": 127.3725464,
     "y": 37.7591409,
     "score": 4.96,
-    "reviews": 4783,
-    "blog_reviews": 500,
+    "reviews": 4800,
+    "blog_reviews": 507,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -1801,7 +1801,7 @@
    "rating": {
     "pooled": 4.96,
     "bayes": 4.94,
-    "total_reviews": 4785,
+    "total_reviews": 4802,
     "source": "네이버"
    },
    "nav": {
@@ -1941,8 +1941,8 @@
      "date": "2026.07.22."
     }
    ],
-   "evidence_days_ago": 127,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 134,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-36516869",
@@ -1955,8 +1955,8 @@
     "x": 127.3465517,
     "y": 37.846748,
     "score": 4.61,
-    "reviews": 5742,
-    "blog_reviews": 539,
+    "reviews": 5737,
+    "blog_reviews": 538,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -1982,7 +1982,7 @@
    "rating": {
     "pooled": 4.61,
     "bayes": 4.6,
-    "total_reviews": 5742,
+    "total_reviews": 5737,
     "source": "네이버"
    },
    "nav": {
@@ -2089,7 +2089,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-11-27"
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1665394852",
@@ -2102,8 +2102,8 @@
     "x": 127.352229,
     "y": 37.8891034,
     "score": 4.87,
-    "reviews": 4861,
-    "blog_reviews": 541,
+    "reviews": 4863,
+    "blog_reviews": 542,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2127,7 +2127,7 @@
    "rating": {
     "pooled": 4.87,
     "bayes": 4.86,
-    "total_reviews": 4861,
+    "total_reviews": 4863,
     "source": "네이버"
    },
    "nav": {
@@ -2237,8 +2237,8 @@
     "차량 56분(선호 50분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 143,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 150,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1963218572",
@@ -2251,8 +2251,8 @@
     "x": 126.9560547,
     "y": 37.7409497,
     "score": 4.91,
-    "reviews": 1704,
-    "blog_reviews": 235,
+    "reviews": 1710,
+    "blog_reviews": 233,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2287,7 +2287,7 @@
    "rating": {
     "pooled": 4.91,
     "bayes": 4.87,
-    "total_reviews": 1713,
+    "total_reviews": 1719,
     "source": "네이버"
    },
    "nav": {
@@ -2436,8 +2436,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 100,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 107,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1603157357",
@@ -2450,8 +2450,8 @@
     "x": 127.3645183,
     "y": 38.0189834,
     "score": 4.93,
-    "reviews": 6330,
-    "blog_reviews": 954,
+    "reviews": 6345,
+    "blog_reviews": 957,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2477,7 +2477,7 @@
    "rating": {
     "pooled": 4.93,
     "bayes": 4.92,
-    "total_reviews": 6330,
+    "total_reviews": 6345,
     "source": "네이버"
    },
    "nav": {
@@ -2598,8 +2598,8 @@
     "차량 64분(선호 50분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 71,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 78,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1459700349",
@@ -2612,8 +2612,8 @@
     "x": 127.0330822,
     "y": 37.6764256,
     "score": 4.71,
-    "reviews": 2796,
-    "blog_reviews": 1240,
+    "reviews": 2794,
+    "blog_reviews": 1245,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2632,6 +2632,7 @@
     "status": "Y",
     "dist_m": 4,
     "facility_icons": [
+     "주차가능",
      "예약가능"
     ],
     "store_infos": [
@@ -2646,7 +2647,7 @@
    "rating": {
     "pooled": 4.71,
     "bayes": 4.69,
-    "total_reviews": 2824,
+    "total_reviews": 2822,
     "source": "네이버"
    },
    "nav": {
@@ -2776,7 +2777,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-11-27"
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-2077381440",
@@ -2789,8 +2790,8 @@
     "x": 126.6916534,
     "y": 37.741891,
     "score": 4.97,
-    "reviews": 322,
-    "blog_reviews": 583,
+    "reviews": 331,
+    "blog_reviews": 573,
     "status": null,
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -2818,8 +2819,8 @@
    },
    "rating": {
     "pooled": 4.97,
-    "bayes": 4.9,
-    "total_reviews": 322,
+    "bayes": 4.91,
+    "total_reviews": 331,
     "source": "네이버"
    },
    "nav": {
@@ -2911,7 +2912,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-11-27"
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-35854046",
@@ -2924,8 +2925,8 @@
     "x": 127.2510903,
     "y": 37.8693511,
     "score": 4.57,
-    "reviews": 2369,
-    "blog_reviews": 974,
+    "reviews": 2370,
+    "blog_reviews": 971,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2957,7 +2958,7 @@
    "rating": {
     "pooled": 4.57,
     "bayes": 4.56,
-    "total_reviews": 2385,
+    "total_reviews": 2386,
     "source": "네이버"
    },
    "nav": {
@@ -3086,8 +3087,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 81,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 88,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-35559736",
@@ -3100,7 +3101,7 @@
     "x": 127.5168522,
     "y": 37.7019939,
     "score": 4.48,
-    "reviews": 4597,
+    "reviews": 4617,
     "blog_reviews": 987,
     "status": null,
     "new_open": false,
@@ -3127,7 +3128,7 @@
    "rating": {
     "pooled": 4.48,
     "bayes": 4.47,
-    "total_reviews": 4597,
+    "total_reviews": 4617,
     "source": "네이버"
    },
    "nav": {
@@ -3231,8 +3232,8 @@
     "🚿 화장실·샤워실 청결 언급"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 136,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 143,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1031240390",
@@ -3245,7 +3246,7 @@
     "x": 127.2007362,
     "y": 37.3071241,
     "score": 4.47,
-    "reviews": 9625,
+    "reviews": 9624,
     "blog_reviews": 230,
     "status": null,
     "new_open": false,
@@ -3278,7 +3279,7 @@
    "rating": {
     "pooled": 4.47,
     "bayes": 4.47,
-    "total_reviews": 9629,
+    "total_reviews": 9628,
     "source": "네이버"
    },
    "nav": {
@@ -3406,8 +3407,8 @@
      "date": "2021.05.22."
     }
    ],
-   "evidence_days_ago": 448,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 455,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-33445436",
@@ -3420,7 +3421,7 @@
     "x": 127.2737431,
     "y": 37.7496494,
     "score": 4.3,
-    "reviews": 3403,
+    "reviews": 3405,
     "blog_reviews": 734,
     "status": null,
     "new_open": false,
@@ -3447,7 +3448,7 @@
    "rating": {
     "pooled": 4.3,
     "bayes": 4.3,
-    "total_reviews": 3403,
+    "total_reviews": 3405,
     "source": "네이버"
    },
    "nav": {
@@ -3614,8 +3615,8 @@
     "🚿 화장실·샤워실 청결 언급"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 74,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 81,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-2087896252",
@@ -3752,8 +3753,8 @@
     "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 90,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 97,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1126871443",
@@ -3766,8 +3767,8 @@
     "x": 126.8273577,
     "y": 37.3809488,
     "score": 4.34,
-    "reviews": 3044,
-    "blog_reviews": 563,
+    "reviews": 3047,
+    "blog_reviews": 562,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -3782,7 +3783,7 @@
     "kakao_url": "http://place.map.kakao.com/862550219",
     "kakao_road_address": "경기 시흥시 동서로 706-90",
     "rating": 2.2,
-    "review_count": 57,
+    "review_count": 58,
     "status": "Y",
     "dist_m": 161,
     "facility_icons": [
@@ -3800,7 +3801,7 @@
    "rating": {
     "pooled": 4.34,
     "bayes": 4.34,
-    "total_reviews": 3101,
+    "total_reviews": 3105,
     "source": "네이버"
    },
    "nav": {
@@ -3958,8 +3959,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 179,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 186,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-2007947779",
@@ -4117,7 +4118,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 5,
-   "verified_at": "2026-11-27"
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1683482854",
@@ -4130,8 +4131,8 @@
     "x": 126.7726091,
     "y": 37.4568068,
     "score": 4.35,
-    "reviews": 1587,
-    "blog_reviews": 408,
+    "reviews": 1591,
+    "blog_reviews": 413,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -4145,8 +4146,8 @@
     "kakao_id": "1500480243",
     "kakao_url": "http://place.map.kakao.com/1500480243",
     "kakao_road_address": "인천 남동구 만의골로 155",
-    "rating": 2.6,
-    "review_count": 14,
+    "rating": 2.5,
+    "review_count": 13,
     "status": "Y",
     "dist_m": 57,
     "facility_icons": [],
@@ -4157,7 +4158,7 @@
    "rating": {
     "pooled": 4.35,
     "bayes": 4.34,
-    "total_reviews": 1601,
+    "total_reviews": 1604,
     "source": "네이버"
    },
    "nav": {
@@ -4318,8 +4319,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 108,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 115,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-36630874",
@@ -4493,8 +4494,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 229,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 236,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-38590053",
@@ -4507,8 +4508,8 @@
     "x": 127.1001071,
     "y": 37.2273882,
     "score": 4.17,
-    "reviews": 1604,
-    "blog_reviews": 397,
+    "reviews": 1606,
+    "blog_reviews": 398,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -4542,7 +4543,7 @@
    "rating": {
     "pooled": 4.17,
     "bayes": 4.17,
-    "total_reviews": 1604,
+    "total_reviews": 1606,
     "source": "네이버"
    },
    "nav": {
@@ -4665,8 +4666,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 309,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 316,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-13466661",
@@ -4680,7 +4681,7 @@
     "y": 37.6046663,
     "score": 4.31,
     "reviews": 1899,
-    "blog_reviews": 1692,
+    "blog_reviews": 1694,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -4819,8 +4820,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 607,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 614,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-1896400137",
@@ -4833,7 +4834,7 @@
     "x": 126.7499966,
     "y": 37.4552648,
     "score": 4.28,
-    "reviews": 1541,
+    "reviews": 1540,
     "blog_reviews": 475,
     "status": null,
     "new_open": false,
@@ -4865,7 +4866,7 @@
    "rating": {
     "pooled": 4.28,
     "bayes": 4.28,
-    "total_reviews": 1541,
+    "total_reviews": 1540,
     "source": "네이버"
    },
    "nav": {
@@ -4958,8 +4959,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 163,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 170,
+   "verified_at": "2026-12-04"
   },
   {
    "id": "naver-19998427",
@@ -5125,8 +5126,8 @@
     "차량 59분(선호 50분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 372,
-   "verified_at": "2026-11-27"
+   "evidence_days_ago": 379,
+   "verified_at": "2026-12-04"
   }
  ]
 }
