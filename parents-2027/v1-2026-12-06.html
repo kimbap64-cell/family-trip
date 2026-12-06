@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부모님 가족여행 숙소</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE 가족에게 돌려보는 비교표. 차분하고 글씨 크게
+   IDEA 온천 리조트 안내 책자의 숙소 비교면
+   PICTURE 출발지 네 곳에서 숙소까지 걸리는 시간을 한 줄씩 그린 거리표
+   COLOUR 흰 바탕, 온천 물빛 짙은 옥색 띠, 90분 넘는 곳만 주홍
+   TYPE IBM Plex Sans KR 700 + 400
+   LAYOUT 위 옥색 띠에 제목과 결론, 그 아래 거리표, 숙소 카드는 한 줄씩 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1614);--ink:light-dark(#14201d,#e6eeeb);--sub:light-dark(#4d5c58,#a9b8b3);--jade:light-dark(#0d5c4f,#0a3d35);--mint:light-dark(#e6f3ef,#15241f);--line:light-dark(#d5e2de,#28403a);--hot:light-dark(#c8402a,#ff7a5c);--ok:light-dark(#0d7a64,#4fd1b0)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header.band{background:var(--jade);color:#fff}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.1;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{font-size:clamp(24px,4vw,30px);line-height:1.2;margin:0 0 14px;letter-spacing:-.01em}
+.lead{font-size:19px;max-width:44em;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:16px;opacity:.95}
+.facts b{font-weight:700}
+.chart{background:var(--mint);border-radius:14px;padding:18px clamp(12px,3vw,24px)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;margin-bottom:10px;color:var(--sub)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:4px;border:2px solid var(--bg)}
+.d0{background:#2f6fd6}.d1{background:#0d7a64}.d2{background:#b04fc0}.d3{background:#d08a00}
+.row{display:grid;grid-template-columns:minmax(7.5em,11em) minmax(0,1fr);gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.row .nm{font-size:16px;font-weight:600;line-height:1.25}
+.row .nm small{display:block;font-weight:400;color:var(--sub);font-size:13px}
+.track{position:relative;height:30px}
+.track .base{position:absolute;left:0;right:0;top:14px;height:2px;background:var(--line)}
+.track .lim{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed var(--hot)}
+.track .dot{position:absolute;top:8px;margin-left:-7px}
+.axis{display:grid;grid-template-columns:minmax(7.5em,11em) minmax(0,1fr);gap:10px;font-size:13px;color:var(--sub)}
+.axis .t{position:relative;height:18px}
+.axis .t span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.note{font-size:15px;color:var(--sub);margin:10px 0 0}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px}
+.pick{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.pick b{display:block;font-size:19px}
+.pick p{margin:6px 0 0;font-size:16px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.filters button{font:inherit;font-size:16px;min-height:44px;padding:8px 16px;border-radius:22px;border:1.5px solid var(--jade);background:var(--bg);color:var(--ink);cursor:pointer}
+:root[data-theme=dark] .filters button,.filters button{border-color:var(--ok)}
+.filters button[aria-pressed=true]{background:var(--ok);color:var(--bg);font-weight:700}
+.filters button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,3vw,24px);margin-bottom:16px}
+.card h3{font-size:24px;line-height:1.25;margin:0;letter-spacing:-.01em}
+.card .where{color:var(--sub);font-size:16px;margin:2px 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tag{font-size:14px;padding:3px 10px;border-radius:12px;background:var(--mint);white-space:nowrap}
+.tag.hot{background:color-mix(in srgb,var(--hot) 15%,var(--bg));color:var(--hot);font-weight:600}
+.tag.ok{color:var(--ok);font-weight:600}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:10px;background:var(--mint);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.price .big{font-size:26px;font-weight:700;white-space:nowrap}
+.price small{display:block;color:var(--sub);font-size:14px}
+.times{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px;margin-bottom:10px}
+.times span{white-space:nowrap}
+.times .over{color:var(--hot);font-weight:700}
+dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 12px;margin:0}
+dt{font-weight:700;color:var(--sub);font-size:15px;padding-top:2px}
+dd{margin:0}
+dd ul{margin:0;padding-left:1.1em}
+.warn{color:var(--hot)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;background:var(--jade);color:#fff;text-decoration:none;font-weight:600;font-size:16px}
+.links a.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.links a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.muted{color:var(--sub);font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--sub);font-weight:600}
+.scroll{overflow-x:auto}
+footer{color:var(--sub);font-size:15px}
+@media(max-width:600px){
+ body{font-size:17px}
+ .row,.axis{grid-template-columns:6.5em minmax(0,1fr)}
+ dl{grid-template-columns:minmax(0,1fr)}
+ dt{padding-top:6px}
+ table{font-size:14px}
+ .stack thead{display:none}
+ .stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}
+ .stack td{border:0;padding:2px 0}
+ .stack td::before{content:attr(data-l) " · ";color:var(--sub);font-weight:600}
+}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <p style="margin:0 0 12px;font-size:16px;background:rgba(255,255,255,.15);padding:8px 12px;border-radius:8px">이전 버전입니다 (2026-12-06 첫 안). <a href="index.html" style="color:#fff;font-weight:700">최신 버전 보기</a></p>
+  <h1>부모님 가족여행 숙소 후보 13곳</h1>
+  <p class="lead">숙소 안에서 밥·온천·산책을 해결할 수 있는 곳을 골랐습니다. 아래 표에서 사는 곳별 이동시간을 보시고, 카드에서 가격과 숙소 안 시설을 비교해 주세요.</p>
+  <div class="facts">
+   <span><b>날짜</b> 2027년 1월 11일(월)~14일(목) 중 1박, 모두 평일</span>
+   <span><b>인원</b> 10명</span>
+   <span><b>가격</b> 2026-12-06 여기어때 조회, 변동 가능</span>
+  </div>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>사는 곳에서 숙소까지 걸리는 시간</h2>
+  <div class="chart">
+   <div class="legend">
+    <span><i class="dot d0"></i>성남시청</span><span><i class="dot d1"></i>하남시청</span><span><i class="dot d2"></i>광명시청</span><span><i class="dot d3"></i>용산구청</span>
+    <span style="color:var(--hot)">점선 = 1시간 30분</span>
+   </div>
+   <div id="rows"></div>
+   <div class="axis"><span></span><div class="t" id="ticks"></div></div>
+  </div>
+  <p class="note">카카오내비 미래 길찾기로 2027-01-12(화) 오전 10시 출발 기준 승용차 시간을 계산했습니다. 광명은 동쪽 숙소(포천·양평·원주·홍천·여주)까지 1시간 30분을 넘습니다. 네 곳 모두 1시간 30분 안에 드는 곳은 곤지암, 마이다스, 안토, 소노캄 고양입니다.</p>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>먼저 보시면 좋은 4곳</h2>
+  <div class="picks">
+   <div class="pick"><b>더 스테이 힐링 파크 (가평 설악)</b><p>숙소 안 산책로·정원을 투숙객 무료로 걷고, 사우나와 식당이 본관에 있습니다. 사우나가 화요일 휴장이라 1월 13일(수) 입실을 권합니다.</p></div>
+   <div class="pick"><b>쉐르빌 온천관광호텔 (양평)</b><p>유황 온천이 06~21시 운영, 한식당이 호텔 안에 있습니다. 10명 기준 39만 6천원으로 저렴하지만 큰 방이 2개만 남았습니다.</p></div>
+   <div class="pick"><b>한화리조트 산정호수 안시 (포천)</b><p>찾아두신 곳. 걸어서 산정호수 둘레길, 지하 온천 사우나. 광명에서 1시간 51분으로 깁니다.</p></div>
+   <div class="pick"><b>곤지암리조트 (광주)</b><p>찾아두신 곳. 가장 가깝고 식당이 많습니다. 다만 온천 사우나는 없고, 화담숲은 겨울 휴원 가능성이 큽니다.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>숙소별 자세히</h2>
+  <div class="filters" role="group" aria-label="보기 선택">
+   <button type="button" id="f-all" aria-pressed="true">전체 13곳</button>
+   <button type="button" id="f-spa" aria-pressed="false">온천·사우나 있음</button>
+   <button type="button" id="f-90" aria-pressed="false">네 곳 모두 90분 안</button>
+  </div>
+  <p class="muted">가격은 10명이 방 2~3개에 나눠 자는 경우로 계산했습니다(방 조합은 카드에 적음). 부부별로 방을 따로 쓰시면 금액이 달라집니다.</p>
+  <div id="cards"></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>찾아봤지만 뺀 곳</h2>
+  <div class="scroll">
+  <table class="stack">
+   <thead><tr><th>숙소</th><th>뺀 이유</th></tr></thead>
+   <tbody>
+    <tr><td data-l="숙소">이천 미란다호텔</td><td data-l="이유">호텔스닷컴 평점 6.2(후기 253개)에 시설 노후 후기가 많고, 1월 12일 빈방이 없음. 공식 홈페이지 주소가 다른 사이트로 넘어감</td></tr>
+    <tr><td data-l="숙소">그랜드 워커힐 서울</td><td data-l="이유">방이 최대 3인, 디럭스 1박 39만 9천원. 사우나가 남성 전용(1인 5만 5천원)</td></tr>
+    <tr><td data-l="숙소">포레스트 리솜 (제천)</td><td data-l="이유">스파는 좋지만 광명에서 2시간 21분, 용산에서 2시간 3분</td></tr>
+    <tr><td data-l="숙소">한화리조트 양평</td><td data-l="이유">여기어때·야놀자에서 판매하지 않아 가격 확인 불가</td></tr>
+    <tr><td data-l="숙소">파라다이스시티 (인천)</td><td data-l="이유">찜질 스파 씨메르가 있으나 이번에 날짜별 가격을 확인하지 못함</td></tr>
+   </tbody>
+  </table>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>예약 전에 전화로 확인할 것</h2>
+  <ul>
+   <li>10명이 한 자리에 앉을 수 있는 식당 자리(저녁), 의자 좌석인지</li>
+   <li>방 두세 개를 같은 층·가까운 곳으로 배정해 줄 수 있는지</li>
+   <li>엘리베이터에서 방까지 거리, 욕실 턱과 미끄럼 방지 매트</li>
+   <li>온천·사우나 휴장일 (숙소마다 요일이 다름)</li>
+  </ul>
+ </div>
+</section>
+
+<footer class="band" style="padding-top:0">
+ <div class="wrap">
+  <p>가격·방 종류·시설 시간: 각 숙소의 여기어때 상세 페이지(2026-12-06 조회). 이동시간: 카카오모빌리티 길찾기. 식당 별점: 카카오맵 별점과 후기 수, 별점 4.0 이상이고 후기 30개 이상인 곳만 넣었습니다. 식당 좌석 형태(입식)와 10인석 여부는 확인하지 못했습니다.</p>
+ </div>
+</footer>
+
+<script>
+{
+const O=['성남','하남','광명','용산'];
+const Y=(id,a)=>`https://www.yeogi.com/domestic-accommodations/${id}?checkIn=2027-01-${a}&checkOut=2027-01-${String(+a+1).padStart(2,'0')}&personal=4`;
+const K=id=>`https://place.map.kakao.com/${id}`;
+const P=[
+{k:'stay',n:'더 스테이 힐링 파크',w:'경기 가평군 설악면',t:[60,45,95,66],spa:1,yid:77831,kid:1394026667,night:'13',score:'9.2 (후기 94)',
+ combo:'GARDEN E 타입(기준 4·최대 5인, 조식 2인 포함) 2개',total:517500,extra:'5번째 인원 추가요금 별도(현장)',
+ nights:'사우나(아쿠아 스파)가 매주 화요일 휴장 → 13일(수)~14일(목) 권장. 세 날짜 가격 같음',
+ inside:['식당 본관 11:30~20:30 (15:30~17:00 쉬는 시간), 카페 08:30~22:00, 이마트24 24시간','아쿠아 스파(사우나) 09:00~20:00','와일드가든·별빛정원·힐링산책로 투숙객 무료, \'알파와 앵무\'까지 카트 운행(편도, 선착순 예약)'],
+ caution:'산책로 경사는 현장 확인 필요',
+ eat:[['금강막국수',8806602,'4.2','133','1.1km'],['설악유명막국수',1685775249,'4.7','54','3.7km']],
+ see:[['청평호',8594378,'8.8km, 차로 둘러보기']],
+ course:'1일차 점심 막국수 → 15시 입실 → 정원 산책 → 사우나 → 숙소 식당 저녁 / 2일차 조식 → 산책로 → 11시 퇴실 → 귀가'},
+{k:'chere',n:'쉐르빌 온천관광호텔',w:'경기 양평군 개군면',t:[60,42,103,77],spa:1,yid:75379,kid:11126219,night:'12',score:'8.5 (후기 127)',
+ combo:'패밀리 스위트룸(기준 5·최대 6인) 2개',total:396000,extra:'남은 방 2개뿐이라 마감 가능성 높음',
+ nights:'세 날짜 가격 같음',
+ inside:['한식당 미가연 08:30~21:00, 카페테리아 08:00~21:00','천연 유황 실내 온천 06:00~21:00 (숙박객 9천원, 세신 가능: 최근 후기 기준)','객실 취사 불가, 근처 편의점 걸어서 1~2분(후기)'],
+ caution:'오래된 건물이라 방음·청결 후기가 엇갈림. 목욕만 하러 오는 손님이 많아 주차장 혼잡',
+ eat:[['어무이맛양평해장국 양평본점',10570893,'4.1','270','4.0km']],
+ see:[['세미원',7949686,'20km, 연못 위 평지 산책로']],
+ course:'1일차 해장국 점심 → 15시 입실 → 온천 → 호텔 한식당 저녁 / 2일차 아침 온천 → 11시 퇴실 → 세미원 → 귀가'},
+{k:'sanjeong',n:'한화리조트 산정호수 안시',w:'경기 포천시 영북면',t:[87,81,111,91],spa:1,yid:6729,kid:19337494,night:'12',score:'8.8 (후기 461)',mine:1,
+ combo:'로얄(7인) 1개 + 디럭스(기준 4·최대 6인) 1개',total:369000,extra:'11일(월)은 로얄 매진 → 디럭스 2개 + 2인 추가(1인 1만원) 294,000원',
+ nights:'지하 온천 사우나가 매주 수요일 휴장(후기 기준, 확인 필요) → 12일(화) 입실이면 첫날 저녁 이용 가능',
+ inside:['1층 카페 라끄(한식·양식·치킨), 조식 성인 3만원','지하 1층 온천 사우나','콘도형이라 간단한 취사 가능(전자레인지·밥솥·인덕션), 바비큐장'],
+ caution:'모바일·키오스크 체크인이 어르신께 어렵다는 후기, 샤워 후 욕실 바닥이 젖어 미끄럽다는 후기. 1월 포천은 매우 추움',
+ eat:[['명문이동갈비',7877716,'4.6','137','1.1km'],['능이꿩만두국',26641181,'4.4','41','1.0km'],['호수가든',9633280,'4.3','52','0.2km']],
+ see:[['산정호수',7912200,'0.8km, 호수 둘레길 걸어서'],['포천아트밸리',11520510,'17km, 겨울 운영 여부 확인 필요']],
+ course:'1일차 이동갈비 점심 → 15시 입실 → 온천 사우나 → 카페 라끄 또는 근처 식당 저녁 / 2일차 조식 → 산정호수 둘레길 짧게 → 퇴실'},
+{k:'konjiam',n:'곤지암리조트',w:'경기 광주시 도척면',t:[41,37,84,68],spa:0,yid:67751,kid:8190409,night:'12',score:'9.5 (후기 557)',mine:1,
+ combo:'디럭스 미취사형(기준 5·최대 7인) 2개',total:517500,extra:'취사하려면 노블 A(6~8인) 320,850원 + 디럭스 = 579,600원',
+ nights:'패밀리 스파가 월요일 휴무 → 12일(화)·13일(수) 입실 권장',
+ inside:['리조트 안 식당 미라시아(뷔페)·담하(한식)·카페테리아·라그로타·느티나무 바비큐, GS편의점','패밀리 스파 화~일 11:00~20:00 (물놀이형, 수영모 필수). 온천 사우나는 목록에 없음','볼링장·노래방·당구장'],
+ caution:'화담숲은 매년 겨울 휴원하고 2026년엔 3월 28일 개장 → 1월 휴원 가능성 높음(확인 필요). 곤돌라는 주말만',
+ eat:[],eatNote:'근처 소머리국밥집들은 카카오 별점이 기준(4.0) 미만이라 넣지 않았습니다. 리조트 안 식당을 권합니다.',
+ see:[['경기도자박물관',17807469,'3.2km, 실내 전시']],
+ course:'1일차 15시 입실 → 리조트 한식당 저녁 → 볼링·노래방 / 2일차 조식 → 도자박물관 → 귀가'},
+{k:'anto',n:'안토 (북한산 우이동)',w:'서울 강북구 우이동',t:[57,44,65,45],spa:1,yid:68574,kid:1820675401,night:'12',score:'9.3 (후기 822)',
+ combo:'파인 패밀리 스위트(6~8인) 1개 + 팀버 스위트(2~4인) 1개',total:1328000,extra:'가장 비쌈',
+ nights:'부대시설 휴관은 1월 6일이라 해당 없음. 세 날짜 가격 같음',
+ inside:['레스토랑 우디 플레이트 점심 12:00~14:30, 저녁 18:00~21:00','사우나 07:00~21:00, 실내 수영장, 루프탑 자쿠지','편의점'],
+ caution:'우이령길은 길어서 입구 근처만 걷기',
+ eat:[['우리콩순두부',9894116,'4.5','132','0.2km'],['크을농',2109168283,'4.2','45','2.2km']],
+ see:[['북한산 우이령길 입구',22019930,'0.2km'],['국립4.19민주묘지',10856260,'1.7km, 평지 묘역 산책']],
+ course:'1일차 순두부 점심 → 15시 입실 → 사우나 → 레스토랑 저녁 / 2일차 조식 → 4.19묘지 산책 → 퇴실'},
+{k:'oak',n:'오크밸리리조트 밸리빌리지',w:'강원 원주시 지정면',t:[68,67,112,97],spa:1,yid:64479,kid:8024248,night:'12',score:'8.8 (후기 1,725)',
+ combo:'31평(기준·최대 5인) 2개',total:400000,extra:'힐스빌리지 35평 2개는 480,000원',
+ nights:'세 날짜 가격 같음. 12월 17일부터 스키장 운영',
+ inside:['레스토랑·카페·편의점','사우나(힐스빌리지 타워 D, 운영시간·요금 확인 필요), 수영장 10:00~18:00','조각공원 "숨길" 야간 산책 일몰~22:00'],
+ caution:'밸리·힐스빌리지 건물이 떨어져 있어 이동 확인 필요',
+ eat:[['섬강한우촌',9173838,'4.8','40','5.7km'],['한성본가',1631209785,'4.0','58','2.7km']],
+ see:[['뮤지엄 산',21674777,'2.2km, 실내 전시+야외 정원(걷는 거리 김)']],
+ course:'1일차 한우 점심 → 15시 입실 → 사우나 → 저녁 → 숨길 야간 산책 / 2일차 조식 → 뮤지엄 산 → 귀가'},
+{k:'vivaldi',n:'소노벨 비발디파크',w:'강원 홍천군 서면',t:[84,66,121,92],spa:1,yid:6576,kid:11700350,night:'12',score:'9.2 (후기 2,753)',
+ combo:'스위트(기준 5·최대 8인) 2개',total:482000,extra:'11일(월) 입실은 582,000원',
+ nights:'12일·13일 입실이 10만원 쌈',
+ inside:['식당·카페·편의점, 객실 취사 가능(B·C동 취사형)','시설 목록에 온천·스파·워터파크 표시(운영시간 확인 필요)'],
+ caution:'1월은 스키 시즌이라 붐빔. 조식 성인 4만 3천원',
+ eat:[['장수닭갈비막국수',1712864182,'4.5','62','2.6km'],['금수강산막국수',14572546,'4.2','150','4.2km'],['홍천화로구이 2호점',20148672,'4.1','45','2.8km']],
+ see:[],seeNote:'주변은 산행 위주라 리조트 안에서 쉬는 쪽을 권합니다.',
+ course:'1일차 막국수 점심 → 15시 입실 → 스파 → 화로구이 저녁 / 2일차 조식 → 퇴실'},
+{k:'sun',n:'남한강 썬밸리호텔',w:'경기 여주시',t:[60,61,103,100],spa:1,yid:6663,kid:24063025,night:'12',score:'9.0 (후기 629)',
+ combo:'더블트윈(기준 2·최대 4인) 3개',total:494118,extra:'기준 초과 인원 요금 별도(확인 필요)',
+ nights:'세 날짜 가격 같음',
+ inside:['13층 레스토랑 씨엘로(조식 뷔페 투숙객 사전예약 2만원, 저녁 운영은 확인 필요)','사우나 06:00~21:00, 실내 워터파크 10:00~18:00'],
+ caution:'테라스 온돌방은 바닥 생활이라 피하는 게 좋음',
+ eat:[],eatNote:'근처 쌀밥·한정식집은 카카오 별점이 기준(4.0) 미만이라 넣지 않았습니다.',
+ see:[['신륵사',7969214,'0.5km, 강변 평지 산책'],['강천섬',14557512,'7.6km']],
+ course:'1일차 15시 입실 → 사우나 → 저녁 / 2일차 조식 → 신륵사 강변 산책 → 귀가'},
+{k:'onyang',n:'온양관광호텔',w:'충남 아산시',t:[90,106,97,103],spa:1,yid:6669,kid:8019616,night:'12',score:'7.5 (후기 662)',
+ combo:'슈페리어 트윈(2인) 5개, 부부별 침대방',total:550000,extra:'조식+온천 2인 포함 슈페리어 트윈 5개는 800,000원',
+ nights:'대온천탕 셋째 주 화요일(1월 19일) 휴무라 해당 없음',
+ inside:['대온천탕 06:00~20:00 (투숙객 1만 2천원), 스파 테라피','조식 식당 온궁(평일 세미뷔페, 저녁 운영은 확인 필요), 베이커리','장애인 편의시설 표시'],
+ caution:'오래된 건물. 디럭스 온돌방은 바닥 생활',
+ eat:[],eatNote:'근처 식당은 카카오 후기가 30개 미만이라 넣지 않았습니다.',
+ see:[['신정호수공원',414686244,'2.0km, 평지 호수 둘레길'],['현충사',23976998,'4.1km, 넓은 평지 경내']],
+ course:'1일차 15시 입실 → 대온천탕 → 저녁 / 2일차 조식 → 신정호 산책 → 귀가'},
+{k:'midas',n:'마이다스 호텔&리조트',w:'경기 가평군 청평면',t:[56,41,86,62],spa:0,yid:53770,kid:890617340,night:'12',score:'9.2 (후기 575)',
+ combo:'디럭스 할리우드(기준 3·최대 4인) 3개',total:660000,extra:'1명 추가 1만 1천원. 프리미어 듀플렉스는 방 안 계단이 있어 제외',
+ nights:'세 날짜 가격 같음',
+ inside:['레스토랑 디오니소스 점심 12:00~15:00, 저녁 17:00~21:00','온천·사우나는 시설 목록에 없음'],
+ caution:'북한강 경치 위주의 호텔',
+ eat:[],eatNote:'주변 식당은 이번에 조사하지 않았습니다.',
+ see:[],
+ course:'1일차 15시 입실 → 강변 경치 → 호텔 레스토랑 저녁 / 2일차 조식 → 퇴실'},
+{k:'sono',n:'소노캄 고양',w:'경기 고양시 일산동구',t:[67,55,37,34],spa:0,yid:6574,kid:1121384212,night:'12',score:'9.5 (후기 1,933)',
+ combo:'스위트(4인) 2개 + 패밀리(2인) 1개',total:908000,extra:'',
+ nights:'세 날짜 가격 같음',
+ inside:['식당·카페, 조식 성인 5만원','수영장·피트니스. 사우나는 목록에 없음','장애인 편의시설 표시'],
+ caution:'광명·용산에서 가장 가까움',
+ eat:[],eatNote:'주변 식당은 이번에 조사하지 않았습니다.',
+ see:[],seeNote:'일산호수공원이 근처(평지 산책)',
+ course:'1일차 15시 입실 → 호텔 저녁 / 2일차 조식 → 호수공원 → 퇴실'},
+{k:'sesim',n:'세심천 온천호텔',w:'충남 예산군 삽교읍 (덕산온천)',t:[108,123,110,118],spa:1,yid:76174,kid:26468226,night:'12',score:'9.0 (후기 297)',
+ combo:'단체 6인실(6~7인) 1개 + 특실(5~6인) 1개',total:280000,extra:'두 방 모두 남은 방 1개. 11일(월)은 특실 매진 → 가족탕 특실로 310,000원',
+ nights:'모든 출발지에서 1시간 48분 이상',
+ inside:['대온천탕 05:30~20:00 투숙객 무료, 야외 노천탕','식당 정보 없음(확인 필요)'],
+ caution:'이동시간 기준(1시간 30분) 초과',
+ eat:[['큰마루곱창',1614444796,'4.9','158','6.3km']],
+ see:[['수덕사',17737530,'4.5km, 계단·경사 있음']],
+ course:'1일차 15시 입실 → 온천 → 저녁 / 2일차 아침 온천 → 퇴실'},
+{k:'splas',n:'스플라스 리솜 (덕산)',w:'충남 예산군 덕산면',t:[109,124,111,119],spa:1,yid:87530,kid:247665176,night:'12',score:'9.2 (후기 1,437)',
+ combo:'S25 플렉스 클린(기준 5·최대 7인) 2개',total:492000,extra:'',
+ nights:'12일·13일 입실 가격',
+ inside:['온천 사우나 07:00~19:00, 워터파크 09:00~18:00','레스토랑, 조식 성인 4만 3천원, 편의점'],
+ caution:'이동시간 기준(1시간 30분) 초과',
+ eat:[['산촌식당',1549024454,'4.4','30','5.2km, 수덕사 앞 산채']],
+ see:[['수덕사',17737530,'계단·경사 있음']],
+ course:'1일차 15시 입실 → 온천 → 저녁 / 2일차 조식 → 퇴실'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const won=n=>n.toLocaleString('ko-KR')+'원';
+const MAX=130;
+const pct=m=>Math.min(m,MAX)/MAX*100;
+document.getElementById('rows').innerHTML=P.map(p=>`<div class="row"><div class="nm">${esc(p.n.replace(/ \(.*\)/,''))}<small>${esc(p.w.split(' ').slice(0,2).join(' '))}</small></div><div class="track" role="img" aria-label="${esc(O.map((o,i)=>o+' '+p.t[i]+'분').join(', '))}"><div class="base"></div><div class="lim" style="left:${pct(90)}%"></div>${p.t.map((m,i)=>`<i class="dot d${i}" style="left:${pct(m)}%" title="${O[i]} ${m}분"></i>`).join('')}</div></div>`).join('');
+document.getElementById('ticks').innerHTML=[0,30,60,90,120].map(m=>`<span style="left:${pct(m)}%">${m===0?'0':m%60===0?(m/60)+'시간':Math.floor(m/60)+'시간 '+(m%60)+'분'}</span>`).join('');
+const fmt=m=>m>=60?`${Math.floor(m/60)}시간 ${m%60}분`:`${m}분`;
+const card=p=>{
+ const all90=p.t.every(m=>m<=90);
+ const tags=[p.spa?'<span class="tag ok">온천·사우나</span>':'<span class="tag">온천·사우나 없음</span>',all90?'<span class="tag ok">네 곳 모두 90분 안</span>':'<span class="tag hot">90분 넘는 곳 있음</span>',p.mine?'<span class="tag">찾아두신 곳</span>':'',`<span class="tag">여기어때 ${esc(p.score)}</span>`].join('');
+ const eat=p.eat.length?'<ul>'+p.eat.map(e=>`<li><a href="${K(e[1])}">${esc(e[0])}</a> 카카오맵 ★${e[2]} (후기 ${e[3]}), ${esc(e[4])}</li>`).join('')+'</ul>':'';
+ const see=p.see.length?'<ul>'+p.see.map(s=>`<li><a href="${K(s[1])}">${esc(s[0])}</a> ${esc(s[2])}</li>`).join('')+'</ul>':'';
+ return `<article class="card" data-spa="${p.spa}" data-90="${all90?1:0}">
+ <h3>${esc(p.n)}</h3><p class="where">${esc(p.w)}</p>
+ <div class="tags">${tags}</div>
+ <div class="price"><div><small>10명 1박 (${esc(p.combo)})</small><span class="big">${won(p.total)}</span></div><div><small>1인당</small><span class="big">${won(Math.round(p.total/10/100)*100)}</span></div>${p.extra?`<div class="muted" style="grid-column:1/-1">${esc(p.extra)}</div>`:''}</div>
+ <div class="times">${p.t.map((m,i)=>`<span class="${m>90?'over':''}">${O[i]} ${fmt(m)}</span>`).join('')}</div>
+ <dl>
+ <dt>날짜</dt><dd>${esc(p.nights)}</dd>
+ <dt>숙소 안</dt><dd><ul>${p.inside.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></dd>
+ <dt>주의</dt><dd class="warn">${esc(p.caution)}</dd>
+ <dt>나가서 식사</dt><dd>${eat}${p.eatNote?`<span class="muted">${esc(p.eatNote)}</span>`:''}</dd>
+ <dt>산책·볼거리</dt><dd>${see}${p.seeNote?`<span class="muted">${esc(p.seeNote)}</span>`:''}${!see&&!p.seeNote?'<span class="muted">숙소 안에서 쉬기</span>':''}</dd>
+ <dt>1박 2일</dt><dd>${esc(p.course)}</dd>
+ </dl>
+ <div class="links"><a href="${Y(p.yid,p.night)}">여기어때에서 가격 보기</a><a class="alt" href="${K(p.kid)}">카카오맵 위치</a></div>
+ </article>`;
+};
+document.getElementById('cards').innerHTML=P.map(card).join('');
+const btns={all:document.getElementById('f-all'),spa:document.getElementById('f-spa'),n90:document.getElementById('f-90')};
+const apply=mode=>{
+ Object.entries(btns).forEach(([k,b])=>b.setAttribute('aria-pressed',String(k===mode)));
+ document.querySelectorAll('#cards .card').forEach(c=>{c.hidden=mode==='spa'?c.dataset.spa!=='1':mode==='n90'?c.dataset['90']!=='1':false;});
+};
+btns.all.addEventListener('click',()=>apply('all'));
+btns.spa.addEventListener('click',()=>apply('spa'));
+btns.n90.addEventListener('click',()=>apply('n90'));
+}
+</script>
+</body>
+</html>
