@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 11:39",
+ "generated": "2026-12-11 12:09",
  "scope": "camping",
  "places": [
   {
@@ -13,8 +13,8 @@
     "x": 127.2039756,
     "y": 37.5754092,
     "score": 4.97,
-    "reviews": 2679,
-    "blog_reviews": 435,
+    "reviews": 2708,
+    "blog_reviews": 441,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -48,7 +48,7 @@
    "rating": {
     "pooled": 4.97,
     "bayes": 4.94,
-    "total_reviews": 2686,
+    "total_reviews": 2715,
     "source": "네이버"
    },
    "nav": {
@@ -243,8 +243,8 @@
     "🚿 화장실·샤워실 청결 언급"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 83,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 90,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1205002942",
@@ -257,7 +257,7 @@
     "x": 127.5396739,
     "y": 37.7672092,
     "score": 4.95,
-    "reviews": 4414,
+    "reviews": 4440,
     "blog_reviews": 2122,
     "status": null,
     "new_open": false,
@@ -292,7 +292,7 @@
    "rating": {
     "pooled": 4.95,
     "bayes": 4.93,
-    "total_reviews": 4435,
+    "total_reviews": 4461,
     "source": "네이버"
    },
    "nav": {
@@ -459,7 +459,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-12-04"
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1779393568",
@@ -472,8 +472,8 @@
     "x": 127.3778758,
     "y": 37.7698305,
     "score": 4.97,
-    "reviews": 8587,
-    "blog_reviews": 408,
+    "reviews": 8552,
+    "blog_reviews": 409,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -506,7 +506,7 @@
    "rating": {
     "pooled": 4.97,
     "bayes": 4.96,
-    "total_reviews": 8599,
+    "total_reviews": 8564,
     "source": "네이버"
    },
    "nav": {
@@ -674,8 +674,8 @@
     "🚿 화장실·샤워실 청결 언급"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 268,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 275,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1841805582",
@@ -688,8 +688,8 @@
     "x": 127.1310079,
     "y": 37.6363024,
     "score": 4.81,
-    "reviews": 3895,
-    "blog_reviews": 431,
+    "reviews": 3915,
+    "blog_reviews": 432,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -715,7 +715,7 @@
    "rating": {
     "pooled": 4.81,
     "bayes": 4.79,
-    "total_reviews": 3895,
+    "total_reviews": 3915,
     "source": "네이버"
    },
    "nav": {
@@ -850,8 +850,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 152,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 159,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1861819247",
@@ -864,8 +864,8 @@
     "x": 127.3467722,
     "y": 37.89905,
     "score": 4.96,
-    "reviews": 3865,
-    "blog_reviews": 906,
+    "reviews": 3894,
+    "blog_reviews": 901,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -899,7 +899,7 @@
    "rating": {
     "pooled": 4.96,
     "bayes": 4.94,
-    "total_reviews": 3874,
+    "total_reviews": 3903,
     "source": "네이버"
    },
    "nav": {
@@ -1088,8 +1088,8 @@
     "차량 58분(선호 50분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 116,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 123,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-37471628",
@@ -1102,8 +1102,8 @@
     "x": 127.3484631,
     "y": 37.7471675,
     "score": 4.62,
-    "reviews": 1964,
-    "blog_reviews": 809,
+    "reviews": 1966,
+    "blog_reviews": 812,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -1136,7 +1136,7 @@
    "rating": {
     "pooled": 4.62,
     "bayes": 4.6,
-    "total_reviews": 1986,
+    "total_reviews": 1988,
     "source": "네이버"
    },
    "nav": {
@@ -1354,7 +1354,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-04"
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-38010414",
@@ -1367,7 +1367,7 @@
     "x": 127.4704171,
     "y": 37.6834684,
     "score": 4.61,
-    "reviews": 5586,
+    "reviews": 5603,
     "blog_reviews": 435,
     "status": null,
     "new_open": false,
@@ -1394,7 +1394,7 @@
    "rating": {
     "pooled": 4.61,
     "bayes": 4.6,
-    "total_reviews": 5586,
+    "total_reviews": 5603,
     "source": "네이버"
    },
    "nav": {
@@ -1533,7 +1533,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-12-04"
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1973246258",
@@ -1546,8 +1546,8 @@
     "x": 126.9800313,
     "y": 37.7349975,
     "score": 4.84,
-    "reviews": 16128,
-    "blog_reviews": 1158,
+    "reviews": 16208,
+    "blog_reviews": 1164,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -1573,7 +1573,7 @@
    "rating": {
     "pooled": 4.84,
     "bayes": 4.84,
-    "total_reviews": 16128,
+    "total_reviews": 16208,
     "source": "네이버"
    },
    "nav": {
@@ -1762,8 +1762,8 @@
      "date": "2026.08.16."
     }
    ],
-   "evidence_days_ago": 86,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 93,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1358507181",
@@ -1776,7 +1776,7 @@
     "x": 127.3725464,
     "y": 37.7591409,
     "score": 4.96,
-    "reviews": 4800,
+    "reviews": 4813,
     "blog_reviews": 507,
     "status": null,
     "new_open": false,
@@ -1801,7 +1801,7 @@
    "rating": {
     "pooled": 4.96,
     "bayes": 4.94,
-    "total_reviews": 4802,
+    "total_reviews": 4815,
     "source": "네이버"
    },
    "nav": {
@@ -1941,8 +1941,8 @@
      "date": "2026.07.22."
     }
    ],
-   "evidence_days_ago": 134,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 141,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-36516869",
@@ -1955,7 +1955,7 @@
     "x": 127.3465517,
     "y": 37.846748,
     "score": 4.61,
-    "reviews": 5737,
+    "reviews": 5740,
     "blog_reviews": 538,
     "status": null,
     "new_open": false,
@@ -1982,7 +1982,7 @@
    "rating": {
     "pooled": 4.61,
     "bayes": 4.6,
-    "total_reviews": 5737,
+    "total_reviews": 5740,
     "source": "네이버"
    },
    "nav": {
@@ -2089,7 +2089,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-12-04"
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1665394852",
@@ -2102,8 +2102,8 @@
     "x": 127.352229,
     "y": 37.8891034,
     "score": 4.87,
-    "reviews": 4863,
-    "blog_reviews": 542,
+    "reviews": 4868,
+    "blog_reviews": 541,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2127,7 +2127,7 @@
    "rating": {
     "pooled": 4.87,
     "bayes": 4.86,
-    "total_reviews": 4863,
+    "total_reviews": 4868,
     "source": "네이버"
    },
    "nav": {
@@ -2237,8 +2237,8 @@
     "차량 56분(선호 50분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 150,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 157,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1963218572",
@@ -2250,9 +2250,9 @@
     "road_address": "경기 양주시 장흥면 권율로 327 캠프랩",
     "x": 126.9560547,
     "y": 37.7409497,
-    "score": 4.91,
-    "reviews": 1710,
-    "blog_reviews": 233,
+    "score": 4.9,
+    "reviews": 1721,
+    "blog_reviews": 234,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2285,9 +2285,9 @@
     "phone": ""
    },
    "rating": {
-    "pooled": 4.91,
-    "bayes": 4.87,
-    "total_reviews": 1719,
+    "pooled": 4.9,
+    "bayes": 4.86,
+    "total_reviews": 1730,
     "source": "네이버"
    },
    "nav": {
@@ -2436,8 +2436,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 107,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 114,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1603157357",
@@ -2450,8 +2450,8 @@
     "x": 127.3645183,
     "y": 38.0189834,
     "score": 4.93,
-    "reviews": 6345,
-    "blog_reviews": 957,
+    "reviews": 6355,
+    "blog_reviews": 959,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2477,7 +2477,7 @@
    "rating": {
     "pooled": 4.93,
     "bayes": 4.92,
-    "total_reviews": 6345,
+    "total_reviews": 6355,
     "source": "네이버"
    },
    "nav": {
@@ -2598,8 +2598,8 @@
     "차량 64분(선호 50분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 78,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 85,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1459700349",
@@ -2612,8 +2612,8 @@
     "x": 127.0330822,
     "y": 37.6764256,
     "score": 4.71,
-    "reviews": 2794,
-    "blog_reviews": 1245,
+    "reviews": 2795,
+    "blog_reviews": 1247,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -2647,7 +2647,7 @@
    "rating": {
     "pooled": 4.71,
     "bayes": 4.69,
-    "total_reviews": 2822,
+    "total_reviews": 2823,
     "source": "네이버"
    },
    "nav": {
@@ -2777,7 +2777,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-12-04"
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-2077381440",
@@ -2790,8 +2790,8 @@
     "x": 126.6916534,
     "y": 37.741891,
     "score": 4.97,
-    "reviews": 331,
-    "blog_reviews": 573,
+    "reviews": 336,
+    "blog_reviews": 537,
     "status": null,
     "new_open": true,
     "new_open_since": "2026-09-26",
@@ -2820,7 +2820,7 @@
    "rating": {
     "pooled": 4.97,
     "bayes": 4.91,
-    "total_reviews": 331,
+    "total_reviews": 336,
     "source": "네이버"
    },
    "nav": {
@@ -2912,7 +2912,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-12-04"
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-35854046",
@@ -2926,7 +2926,7 @@
     "y": 37.8693511,
     "score": 4.57,
     "reviews": 2370,
-    "blog_reviews": 971,
+    "blog_reviews": 974,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -3087,8 +3087,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 88,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 95,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-35559736",
@@ -3102,7 +3102,7 @@
     "y": 37.7019939,
     "score": 4.48,
     "reviews": 4617,
-    "blog_reviews": 987,
+    "blog_reviews": 988,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -3232,8 +3232,8 @@
     "🚿 화장실·샤워실 청결 언급"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 143,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 150,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1031240390",
@@ -3246,7 +3246,7 @@
     "x": 127.2007362,
     "y": 37.3071241,
     "score": 4.47,
-    "reviews": 9624,
+    "reviews": 9623,
     "blog_reviews": 230,
     "status": null,
     "new_open": false,
@@ -3279,7 +3279,7 @@
    "rating": {
     "pooled": 4.47,
     "bayes": 4.47,
-    "total_reviews": 9628,
+    "total_reviews": 9627,
     "source": "네이버"
    },
    "nav": {
@@ -3407,8 +3407,8 @@
      "date": "2021.05.22."
     }
    ],
-   "evidence_days_ago": 455,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 462,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-33445436",
@@ -3422,7 +3422,7 @@
     "y": 37.7496494,
     "score": 4.3,
     "reviews": 3405,
-    "blog_reviews": 734,
+    "blog_reviews": 735,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -3615,8 +3615,8 @@
     "🚿 화장실·샤워실 청결 언급"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 81,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 88,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-2087896252",
@@ -3753,8 +3753,8 @@
     "🌱 신규 오픈(네이버 '새로오픈' 표시, 2026-09-26 확인) — 후기 표본이 적어요"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 97,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 104,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1126871443",
@@ -3959,8 +3959,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 186,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 193,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-2007947779",
@@ -4118,7 +4118,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 5,
-   "verified_at": "2026-12-04"
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1683482854",
@@ -4131,8 +4131,8 @@
     "x": 126.7726091,
     "y": 37.4568068,
     "score": 4.35,
-    "reviews": 1591,
-    "blog_reviews": 413,
+    "reviews": 1596,
+    "blog_reviews": 415,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -4158,7 +4158,7 @@
    "rating": {
     "pooled": 4.35,
     "bayes": 4.34,
-    "total_reviews": 1604,
+    "total_reviews": 1609,
     "source": "네이버"
    },
    "nav": {
@@ -4319,8 +4319,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 115,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 122,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-36630874",
@@ -4333,8 +4333,8 @@
     "x": 127.2640635,
     "y": 37.7017905,
     "score": 4.24,
-    "reviews": 2097,
-    "blog_reviews": 403,
+    "reviews": 2099,
+    "blog_reviews": 402,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -4353,6 +4353,7 @@
     "status": "Y",
     "dist_m": 7,
     "facility_icons": [
+     "주차가능",
      "예약가능"
     ],
     "store_infos": [
@@ -4367,7 +4368,7 @@
    "rating": {
     "pooled": 4.24,
     "bayes": 4.24,
-    "total_reviews": 2113,
+    "total_reviews": 2115,
     "source": "네이버"
    },
    "nav": {
@@ -4494,8 +4495,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 236,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 243,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-38590053",
@@ -4508,8 +4509,8 @@
     "x": 127.1001071,
     "y": 37.2273882,
     "score": 4.17,
-    "reviews": 1606,
-    "blog_reviews": 398,
+    "reviews": 1607,
+    "blog_reviews": 397,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -4543,7 +4544,7 @@
    "rating": {
     "pooled": 4.17,
     "bayes": 4.17,
-    "total_reviews": 1606,
+    "total_reviews": 1607,
     "source": "네이버"
    },
    "nav": {
@@ -4666,162 +4667,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 316,
-   "verified_at": "2026-12-04"
-  },
-  {
-   "id": "naver-13466661",
-   "name": "중랑가족캠핑장",
-   "kind": "camping",
-   "naver": {
-    "place_id": "13466661",
-    "category": "캠핑,야영장",
-    "road_address": "서울 중랑구 망우로87길 110",
-    "x": 127.110393,
-    "y": 37.6046663,
-    "score": 4.31,
-    "reviews": 1899,
-    "blog_reviews": 1694,
-    "status": null,
-    "new_open": false,
-    "new_open_since": null,
-    "conveniences": [
-     "주차"
-    ],
-    "phone": "0507-1348-8138"
-   },
-   "kakao": {
-    "found": true,
-    "kakao_id": "2073358160",
-    "kakao_url": "http://place.map.kakao.com/2073358160",
-    "kakao_road_address": "서울 중랑구 망우로87길 110",
-    "rating": 3.0,
-    "review_count": 22,
-    "status": "Y",
-    "dist_m": 50,
-    "facility_icons": [
-     "예약가능"
-    ],
-    "store_infos": [
-     {
-      "title": "주차",
-      "summary": "사이트 바로 옆 1대 무료 주차 가능, 추가 차량은 방문자 주차장 1만원 유료 이용, 입구 근처 공용주차장 이용 가능"
-     }
-    ],
-    "headline": null,
-    "phone": "010-3316-8138"
-   },
-   "rating": {
-    "pooled": 4.31,
-    "bayes": 4.3,
-    "total_reviews": 1921,
-    "source": "네이버"
-   },
-   "nav": {
-    "app_navigation": "nmap://navigation?dlat=37.6046663&dlng=127.110393&dname=%EC%A4%91%EB%9E%91%EA%B0%80%EC%A1%B1%EC%BA%A0%ED%95%91%EC%9E%A5&appname=kr.familytrip.misa",
-    "app_route": "nmap://route/car?dlat=37.6046663&dlng=127.110393&dname=%EC%A4%91%EB%9E%91%EA%B0%80%EC%A1%B1%EC%BA%A0%ED%95%91%EC%9E%A5&appname=kr.familytrip.misa",
-    "app_place": "nmap://place?lat=37.6046663&lng=127.110393&name=%EC%A4%91%EB%9E%91%EA%B0%80%EC%A1%B1%EC%BA%A0%ED%95%91%EC%9E%A5&appname=kr.familytrip.misa",
-    "web_place": "https://map.naver.com/p/entry/place/13466661",
-    "mobile_place": "https://m.place.naver.com/place/13466661/home"
-   },
-   "drive": {
-    "min": 14.0,
-    "km": 13.14,
-    "method": "OSRM(교통 미반영)"
-   },
-   "walk": null,
-   "price": {
-    "est_meal_4p": null,
-    "menus_sample": []
-   },
-   "family": {
-    "mode_a": [
-     "놀이시설"
-    ],
-    "mode_b": {
-     "positive": [
-      {
-       "label": "주차",
-       "quote": "사이트 바로 옆 1대 무료 주차 가능, 추가 차량은 방문자 주차장 1만원 유료 이용, 입구 근처 공용주차장 이용 가능",
-       "src": "kakao-info:2073358160",
-       "date": null
-      },
-      {
-       "label": "주차",
-       "quote": "무료 주차 가능, 추가 차량은 방문자 주차장 1만원 유료 이용, 입구 근처 공용주차장 이용 가능",
-       "src": "kakao-info:2073358160",
-       "date": null
-      }
-     ],
-     "negative": [],
-     "verdict": "확인 필요",
-     "unknown": [
-      "경사·계단·걷는 거리",
-      "쉼터·벤치",
-      "화장실·샤워실 상태(개별 여부·청결)"
-     ],
-     "soft_food": false
-    },
-    "bath": [
-     {
-      "label": "온수 잘 나옴",
-      "quote": "이번에 캠핑장 새로 리뉴얼되고 완전 호텔급이네여 ㅎㅎ매너타임도 잘 지켜지고 온수 콸콸 나오고 화장실 화장실 개수대 등등 서울 동쪽 최고 시설 시립 캠핑장이라 자부합니다",
-      "src": "kakao-review:11983023",
-      "date": "2025-01-25"
-     }
-    ]
-   },
-   "sources": {
-    "blogs": [
-     {
-      "url": "https://m.blog.naver.com/junghun_jo/224415806603",
-      "title": "중랑캠핑숲 바베큐장 12명 평일 저녁 이용 후기 | 양원역에서 걸어서 다녀온 도심 바베큐",
-      "date": "7일 전",
-      "days_ago": 7,
-      "author": "짠짜라짠짠",
-      "chars": 4284,
-      "sponsored": true
-     },
-     {
-      "url": "https://m.blog.naver.com/terryssam/224366540256",
-      "title": "미우새 조현아, 이상형 성시경 캠핑장 초대 사심가득한 1:1 팬미팅",
-      "date": "2026.08.03.",
-      "days_ago": 54,
-      "author": "정이님",
-      "chars": 1447,
-      "sponsored": false
-     }
-    ],
-    "youtube": []
-   },
-   "scores": {
-    "total": 47.2,
-    "tier": "근거부족",
-    "breakdown": {
-     "reputation": 20.2,
-     "evidence": 10,
-     "family_fit": 7,
-     "practicality": 10
-    },
-    "detail": {
-     "rating_pts": 12,
-     "review_pts": 8.2,
-     "source_count": 1,
-     "mode_a": 3,
-     "mode_b": 3,
-     "bath_pts": 1,
-     "drive_pts": 8,
-     "cost_pts": 2
-    },
-    "gates": {
-     "pass": true,
-     "failed": []
-    }
-   },
-   "flags": [],
-   "plan_notes": [],
-   "evidence_days_ago": 614,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 323,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-1896400137",
@@ -4835,7 +4682,7 @@
     "y": 37.4552648,
     "score": 4.28,
     "reviews": 1540,
-    "blog_reviews": 475,
+    "blog_reviews": 476,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -4959,8 +4806,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 170,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 177,
+   "verified_at": "2026-12-11"
   },
   {
    "id": "naver-19998427",
@@ -4974,7 +4821,7 @@
     "y": 37.973174,
     "score": 4.26,
     "reviews": 2092,
-    "blog_reviews": 926,
+    "blog_reviews": 925,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -5126,8 +4973,162 @@
     "차량 59분(선호 50분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 379,
-   "verified_at": "2026-12-04"
+   "evidence_days_ago": 386,
+   "verified_at": "2026-12-11"
+  },
+  {
+   "id": "naver-13466661",
+   "name": "중랑가족캠핑장",
+   "kind": "camping",
+   "naver": {
+    "place_id": "13466661",
+    "category": "캠핑,야영장",
+    "road_address": "서울 중랑구 망우로87길 110",
+    "x": 127.110393,
+    "y": 37.6046663,
+    "score": 4.3,
+    "reviews": 1901,
+    "blog_reviews": 1694,
+    "status": null,
+    "new_open": false,
+    "new_open_since": null,
+    "conveniences": [
+     "주차"
+    ],
+    "phone": "0507-1348-8138"
+   },
+   "kakao": {
+    "found": true,
+    "kakao_id": "2073358160",
+    "kakao_url": "http://place.map.kakao.com/2073358160",
+    "kakao_road_address": "서울 중랑구 망우로87길 110",
+    "rating": 3.0,
+    "review_count": 22,
+    "status": "Y",
+    "dist_m": 50,
+    "facility_icons": [
+     "예약가능"
+    ],
+    "store_infos": [
+     {
+      "title": "주차",
+      "summary": "사이트 바로 옆 1대 무료 주차 가능, 추가 차량은 방문자 주차장 1만원 유료 이용, 입구 근처 공용주차장 이용 가능"
+     }
+    ],
+    "headline": null,
+    "phone": "010-3316-8138"
+   },
+   "rating": {
+    "pooled": 4.3,
+    "bayes": 4.3,
+    "total_reviews": 1923,
+    "source": "네이버"
+   },
+   "nav": {
+    "app_navigation": "nmap://navigation?dlat=37.6046663&dlng=127.110393&dname=%EC%A4%91%EB%9E%91%EA%B0%80%EC%A1%B1%EC%BA%A0%ED%95%91%EC%9E%A5&appname=kr.familytrip.misa",
+    "app_route": "nmap://route/car?dlat=37.6046663&dlng=127.110393&dname=%EC%A4%91%EB%9E%91%EA%B0%80%EC%A1%B1%EC%BA%A0%ED%95%91%EC%9E%A5&appname=kr.familytrip.misa",
+    "app_place": "nmap://place?lat=37.6046663&lng=127.110393&name=%EC%A4%91%EB%9E%91%EA%B0%80%EC%A1%B1%EC%BA%A0%ED%95%91%EC%9E%A5&appname=kr.familytrip.misa",
+    "web_place": "https://map.naver.com/p/entry/place/13466661",
+    "mobile_place": "https://m.place.naver.com/place/13466661/home"
+   },
+   "drive": {
+    "min": 14.0,
+    "km": 13.14,
+    "method": "OSRM(교통 미반영)"
+   },
+   "walk": null,
+   "price": {
+    "est_meal_4p": null,
+    "menus_sample": []
+   },
+   "family": {
+    "mode_a": [
+     "놀이시설"
+    ],
+    "mode_b": {
+     "positive": [
+      {
+       "label": "주차",
+       "quote": "사이트 바로 옆 1대 무료 주차 가능, 추가 차량은 방문자 주차장 1만원 유료 이용, 입구 근처 공용주차장 이용 가능",
+       "src": "kakao-info:2073358160",
+       "date": null
+      },
+      {
+       "label": "주차",
+       "quote": "무료 주차 가능, 추가 차량은 방문자 주차장 1만원 유료 이용, 입구 근처 공용주차장 이용 가능",
+       "src": "kakao-info:2073358160",
+       "date": null
+      }
+     ],
+     "negative": [],
+     "verdict": "확인 필요",
+     "unknown": [
+      "경사·계단·걷는 거리",
+      "쉼터·벤치",
+      "화장실·샤워실 상태(개별 여부·청결)"
+     ],
+     "soft_food": false
+    },
+    "bath": [
+     {
+      "label": "온수 잘 나옴",
+      "quote": "이번에 캠핑장 새로 리뉴얼되고 완전 호텔급이네여 ㅎㅎ매너타임도 잘 지켜지고 온수 콸콸 나오고 화장실 화장실 개수대 등등 서울 동쪽 최고 시설 시립 캠핑장이라 자부합니다",
+      "src": "kakao-review:11983023",
+      "date": "2025-01-25"
+     }
+    ]
+   },
+   "sources": {
+    "blogs": [
+     {
+      "url": "https://m.blog.naver.com/junghun_jo/224415806603",
+      "title": "중랑캠핑숲 바베큐장 12명 평일 저녁 이용 후기 | 양원역에서 걸어서 다녀온 도심 바베큐",
+      "date": "7일 전",
+      "days_ago": 7,
+      "author": "짠짜라짠짠",
+      "chars": 4284,
+      "sponsored": true
+     },
+     {
+      "url": "https://m.blog.naver.com/terryssam/224366540256",
+      "title": "미우새 조현아, 이상형 성시경 캠핑장 초대 사심가득한 1:1 팬미팅",
+      "date": "2026.08.03.",
+      "days_ago": 54,
+      "author": "정이님",
+      "chars": 1447,
+      "sponsored": false
+     }
+    ],
+    "youtube": []
+   },
+   "scores": {
+    "total": 41.2,
+    "tier": "근거부족",
+    "breakdown": {
+     "reputation": 14.2,
+     "evidence": 10,
+     "family_fit": 7,
+     "practicality": 10
+    },
+    "detail": {
+     "rating_pts": 6,
+     "review_pts": 8.2,
+     "source_count": 1,
+     "mode_a": 3,
+     "mode_b": 3,
+     "bath_pts": 1,
+     "drive_pts": 8,
+     "cost_pts": 2
+    },
+    "gates": {
+     "pass": true,
+     "failed": []
+    }
+   },
+   "flags": [],
+   "plan_notes": [],
+   "evidence_days_ago": 621,
+   "verified_at": "2026-12-11"
   }
  ]
 }
