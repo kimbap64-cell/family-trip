@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 12:09",
+ "generated": "2026-12-18 02:12",
  "scope": "day_trip",
  "places": [
   {
@@ -12,9 +12,9 @@
     "road_address": "맹리로 85-1 포레스트벨",
     "x": 127.3345887,
     "y": 37.197332,
-    "score": 4.78,
-    "reviews": 6778,
-    "blog_reviews": 2142,
+    "score": 4.8,
+    "reviews": 6825,
+    "blog_reviews": 2148,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -34,7 +34,7 @@
     "kakao_url": "http://place.map.kakao.com/675038495",
     "kakao_road_address": "경기 용인시 처인구 원삼면 맹리로 85-1",
     "rating": 4.6,
-    "review_count": 114,
+    "review_count": 115,
     "status": "Y",
     "dist_m": 19,
     "facility_icons": [],
@@ -43,9 +43,9 @@
     "phone": "0503-7153-9740"
    },
    "rating": {
-    "pooled": 4.78,
-    "bayes": 4.77,
-    "total_reviews": 6892,
+    "pooled": 4.8,
+    "bayes": 4.79,
+    "total_reviews": 6940,
     "source": "네이버"
    },
    "nav": {
@@ -223,8 +223,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 89,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 96,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1280289689",
@@ -237,8 +237,8 @@
     "x": 126.7488999,
     "y": 37.4231681,
     "score": 4.94,
-    "reviews": 8801,
-    "blog_reviews": 2526,
+    "reviews": 8854,
+    "blog_reviews": 2534,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -258,8 +258,8 @@
     "kakao_id": "1247020078",
     "kakao_url": "http://place.map.kakao.com/1247020078",
     "kakao_road_address": "인천 남동구 서창남순환로216번길 20",
-    "rating": 4.5,
-    "review_count": 51,
+    "rating": 4.6,
+    "review_count": 57,
     "status": "Y",
     "dist_m": 9,
     "facility_icons": [
@@ -277,7 +277,7 @@
    "rating": {
     "pooled": 4.94,
     "bayes": 4.93,
-    "total_reviews": 8852,
+    "total_reviews": 8911,
     "source": "네이버"
    },
    "nav": {
@@ -449,8 +449,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 91,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 98,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11865000",
@@ -463,8 +463,8 @@
     "x": 127.2704721,
     "y": 37.4699278,
     "score": 4.49,
-    "reviews": 1904,
-    "blog_reviews": 2538,
+    "reviews": 1903,
+    "blog_reviews": 2540,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -499,7 +499,7 @@
    "rating": {
     "pooled": 4.49,
     "bayes": 4.48,
-    "total_reviews": 1964,
+    "total_reviews": 1963,
     "source": "네이버"
    },
    "nav": {
@@ -800,8 +800,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 107,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 114,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1487924989",
@@ -814,8 +814,8 @@
     "x": 127.1051005,
     "y": 37.1665187,
     "score": 4.85,
-    "reviews": 12135,
-    "blog_reviews": 2235,
+    "reviews": 12208,
+    "blog_reviews": 2250,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -854,7 +854,7 @@
    "rating": {
     "pooled": 4.85,
     "bayes": 4.84,
-    "total_reviews": 12280,
+    "total_reviews": 12353,
     "source": "네이버"
    },
    "nav": {
@@ -1009,7 +1009,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1253107551",
@@ -1022,7 +1022,7 @@
     "x": 127.3021333,
     "y": 37.1795499,
     "score": 4.76,
-    "reviews": 15883,
+    "reviews": 15881,
     "blog_reviews": 1086,
     "status": "운영 중",
     "new_open": false,
@@ -1066,7 +1066,7 @@
    "rating": {
     "pooled": 4.76,
     "bayes": 4.76,
-    "total_reviews": 15901,
+    "total_reviews": 15899,
     "source": "네이버"
    },
    "nav": {
@@ -1214,8 +1214,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 129,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 136,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1587308093",
@@ -1228,8 +1228,8 @@
     "x": 127.2236163,
     "y": 37.5436277,
     "score": 4.61,
-    "reviews": 27386,
-    "blog_reviews": 3244,
+    "reviews": 27544,
+    "blog_reviews": 3259,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -1267,7 +1267,7 @@
    "rating": {
     "pooled": 4.61,
     "bayes": 4.61,
-    "total_reviews": 27549,
+    "total_reviews": 27707,
     "source": "네이버"
    },
    "nav": {
@@ -1434,8 +1434,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 92,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 99,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1770068822",
@@ -1447,9 +1447,9 @@
     "road_address": "영중로 15 타임스퀘어 4층, 5층",
     "x": 126.9043973,
     "y": 37.5170771,
-    "score": 4.58,
-    "reviews": 17496,
-    "blog_reviews": 3511,
+    "score": 4.59,
+    "reviews": 17596,
+    "blog_reviews": 3526,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -1471,7 +1471,7 @@
     "kakao_url": "http://place.map.kakao.com/1713912549",
     "kakao_road_address": "서울 영등포구 영중로 15",
     "rating": 4.1,
-    "review_count": 190,
+    "review_count": 191,
     "status": "Y",
     "dist_m": 124,
     "facility_icons": [
@@ -1487,9 +1487,9 @@
     "phone": "1644-2153"
    },
    "rating": {
-    "pooled": 4.58,
-    "bayes": 4.58,
-    "total_reviews": 17686,
+    "pooled": 4.59,
+    "bayes": 4.59,
+    "total_reviews": 17787,
     "source": "네이버"
    },
    "nav": {
@@ -1640,7 +1640,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 6,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11631797",
@@ -1653,8 +1653,8 @@
     "x": 126.8754409,
     "y": 37.8005109,
     "score": 4.35,
-    "reviews": 13666,
-    "blog_reviews": 6573,
+    "reviews": 13663,
+    "blog_reviews": 6565,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -1690,7 +1690,7 @@
    "rating": {
     "pooled": 4.35,
     "bayes": 4.35,
-    "total_reviews": 13829,
+    "total_reviews": 13826,
     "source": "네이버"
    },
    "nav": {
@@ -1985,7 +1985,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1225532960",
@@ -1997,9 +1997,9 @@
     "road_address": "유명로 1209 가평양떼목장",
     "x": 127.4737365,
     "y": 37.6438331,
-    "score": 4.56,
-    "reviews": 6574,
-    "blog_reviews": 5481,
+    "score": 4.57,
+    "reviews": 6651,
+    "blog_reviews": 5494,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -2014,7 +2014,7 @@
     "kakao_url": "http://place.map.kakao.com/1185692669",
     "kakao_road_address": "경기 가평군 설악면 유명로 1211-29",
     "rating": 2.7,
-    "review_count": 71,
+    "review_count": 72,
     "status": "Y",
     "dist_m": 155,
     "facility_icons": [],
@@ -2023,9 +2023,9 @@
     "phone": "031-585-1155"
    },
    "rating": {
-    "pooled": 4.56,
-    "bayes": 4.55,
-    "total_reviews": 6645,
+    "pooled": 4.57,
+    "bayes": 4.56,
+    "total_reviews": 6723,
     "source": "네이버"
    },
    "nav": {
@@ -2053,12 +2053,6 @@
      {
       "name": "먹이주기체험(당근)",
       "price": "3000",
-      "description": "",
-      "recommend": false
-     },
-     {
-      "name": "사계절썰매",
-      "price": "0",
       "description": "",
       "recommend": false
      },
@@ -2205,7 +2199,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 6,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1764442532",
@@ -2218,8 +2212,8 @@
     "x": 127.466417,
     "y": 37.5309578,
     "score": 4.92,
-    "reviews": 4291,
-    "blog_reviews": 745,
+    "reviews": 4318,
+    "blog_reviews": 750,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -2252,7 +2246,7 @@
    "rating": {
     "pooled": 4.92,
     "bayes": 4.9,
-    "total_reviews": 4293,
+    "total_reviews": 4320,
     "source": "네이버"
    },
    "nav": {
@@ -2425,8 +2419,8 @@
      "date": "2026.07.15."
     }
    ],
-   "evidence_days_ago": 107,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 114,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11574457",
@@ -2439,8 +2433,8 @@
     "x": 127.2013221,
     "y": 37.2933272,
     "score": 4.56,
-    "reviews": 68368,
-    "blog_reviews": 60323,
+    "reviews": 68378,
+    "blog_reviews": 60454,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -2463,7 +2457,7 @@
     "kakao_url": "http://place.map.kakao.com/784414359",
     "kakao_road_address": "경기 용인시 처인구 포곡읍 에버랜드로 199",
     "rating": 4.4,
-    "review_count": 1272,
+    "review_count": 1275,
     "status": "Y",
     "dist_m": 81,
     "facility_icons": [
@@ -2481,7 +2475,7 @@
    "rating": {
     "pooled": 4.56,
     "bayes": 4.56,
-    "total_reviews": 69640,
+    "total_reviews": 69653,
     "source": "네이버"
    },
    "nav": {
@@ -2901,7 +2895,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11622274",
@@ -2914,8 +2908,8 @@
     "x": 127.352525,
     "y": 37.7427259,
     "score": 4.43,
-    "reviews": 10187,
-    "blog_reviews": 16108,
+    "reviews": 10182,
+    "blog_reviews": 16153,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -2949,7 +2943,7 @@
    "rating": {
     "pooled": 4.43,
     "bayes": 4.43,
-    "total_reviews": 10552,
+    "total_reviews": 10547,
     "source": "네이버"
    },
    "nav": {
@@ -3235,7 +3229,7 @@
     }
    ],
    "evidence_days_ago": 6,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-35708336",
@@ -3248,8 +3242,8 @@
     "x": 127.2894272,
     "y": 37.340776,
     "score": 4.5,
-    "reviews": 11206,
-    "blog_reviews": 31592,
+    "reviews": 11205,
+    "blog_reviews": 31594,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -3264,7 +3258,7 @@
     "kakao_url": "http://place.map.kakao.com/15582723",
     "kakao_road_address": "",
     "rating": 4.2,
-    "review_count": 554,
+    "review_count": 551,
     "status": "Y",
     "dist_m": 70,
     "facility_icons": [
@@ -3282,7 +3276,7 @@
    "rating": {
     "pooled": 4.5,
     "bayes": 4.5,
-    "total_reviews": 11760,
+    "total_reviews": 11756,
     "source": "네이버"
    },
    "nav": {
@@ -3602,7 +3596,7 @@
     }
    ],
    "evidence_days_ago": 1,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-36505156",
@@ -3848,7 +3842,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11622613",
@@ -3861,8 +3855,8 @@
     "x": 127.1624865,
     "y": 37.7527189,
     "score": 4.58,
-    "reviews": 9042,
-    "blog_reviews": 7037,
+    "reviews": 9046,
+    "blog_reviews": 7040,
     "status": "오늘 휴무",
     "new_open": false,
     "new_open_since": null,
@@ -3895,7 +3889,7 @@
    "rating": {
     "pooled": 4.58,
     "bayes": 4.58,
-    "total_reviews": 9255,
+    "total_reviews": 9259,
     "source": "네이버"
    },
    "nav": {
@@ -4087,7 +4081,7 @@
     }
    ],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-19928010",
@@ -4100,7 +4094,7 @@
     "x": 127.542352,
     "y": 37.8324653,
     "score": 4.34,
-    "reviews": 25178,
+    "reviews": 25171,
     "blog_reviews": 6102,
     "status": "운영 중",
     "new_open": false,
@@ -4137,7 +4131,7 @@
    "rating": {
     "pooled": 4.34,
     "bayes": 4.34,
-    "total_reviews": 25361,
+    "total_reviews": 25354,
     "source": "네이버"
    },
    "nav": {
@@ -4330,7 +4324,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1932878505",
@@ -4343,8 +4337,8 @@
     "x": 126.8350312,
     "y": 37.5694189,
     "score": 4.48,
-    "reviews": 9573,
-    "blog_reviews": 25874,
+    "reviews": 9574,
+    "blog_reviews": 25973,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -4361,7 +4355,7 @@
     "kakao_url": "http://place.map.kakao.com/1164966384",
     "kakao_road_address": "서울 강서구 마곡동로 161",
     "rating": 4.4,
-    "review_count": 689,
+    "review_count": 692,
     "status": "Y",
     "dist_m": 3,
     "facility_icons": [
@@ -4379,7 +4373,7 @@
    "rating": {
     "pooled": 4.48,
     "bayes": 4.48,
-    "total_reviews": 10262,
+    "total_reviews": 10266,
     "source": "네이버"
    },
    "nav": {
@@ -4578,7 +4572,7 @@
     }
    ],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-34301448",
@@ -4591,7 +4585,7 @@
     "x": 127.4970632,
     "y": 37.5290899,
     "score": 4.63,
-    "reviews": 23099,
+    "reviews": 23106,
     "blog_reviews": 3842,
     "status": "운영 중",
     "new_open": false,
@@ -4631,7 +4625,7 @@
    "rating": {
     "pooled": 4.63,
     "bayes": 4.63,
-    "total_reviews": 23228,
+    "total_reviews": 23235,
     "source": "네이버"
    },
    "nav": {
@@ -4804,7 +4798,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1566642738",
@@ -4817,8 +4811,8 @@
     "x": 127.3084647,
     "y": 37.1557245,
     "score": 4.75,
-    "reviews": 5214,
-    "blog_reviews": 1820,
+    "reviews": 5259,
+    "blog_reviews": 1828,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -4851,7 +4845,7 @@
    "rating": {
     "pooled": 4.75,
     "bayes": 4.74,
-    "total_reviews": 5214,
+    "total_reviews": 5259,
     "source": "네이버"
    },
    "nav": {
@@ -4993,8 +4987,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 90,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 97,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-38018698",
@@ -5007,8 +5001,8 @@
     "x": 127.3646764,
     "y": 37.1455484,
     "score": 4.55,
-    "reviews": 4814,
-    "blog_reviews": 1333,
+    "reviews": 4815,
+    "blog_reviews": 1338,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -5041,7 +5035,7 @@
    "rating": {
     "pooled": 4.55,
     "bayes": 4.54,
-    "total_reviews": 4844,
+    "total_reviews": 4845,
     "source": "네이버"
    },
    "nav": {
@@ -5198,8 +5192,8 @@
     "고평점(≥4.5)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 89,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 96,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-13162124",
@@ -5212,8 +5206,8 @@
     "x": 127.322095,
     "y": 37.5387311,
     "score": 4.32,
-    "reviews": 7756,
-    "blog_reviews": 8259,
+    "reviews": 7754,
+    "blog_reviews": 8254,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -5246,7 +5240,7 @@
    "rating": {
     "pooled": 4.32,
     "bayes": 4.32,
-    "total_reviews": 7909,
+    "total_reviews": 7907,
     "source": "네이버"
    },
    "nav": {
@@ -5424,8 +5418,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 85,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 92,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-12958532",
@@ -5437,9 +5431,9 @@
     "road_address": "동서로 287",
     "x": 126.7811119,
     "y": 37.3909834,
-    "score": 4.32,
+    "score": 4.31,
     "reviews": 3014,
-    "blog_reviews": 10244,
+    "blog_reviews": 10254,
     "status": "24시간 운영",
     "new_open": false,
     "new_open_since": null,
@@ -5471,8 +5465,8 @@
     "phone": "031-488-6900"
    },
    "rating": {
-    "pooled": 4.32,
-    "bayes": 4.32,
+    "pooled": 4.31,
+    "bayes": 4.31,
     "total_reviews": 3199,
     "source": "네이버"
    },
@@ -5642,7 +5636,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 1,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-12115604",
@@ -5654,9 +5648,9 @@
     "road_address": "대공원광장로 102",
     "x": 127.0198465,
     "y": 37.4264494,
-    "score": 4.44,
-    "reviews": 10764,
-    "blog_reviews": 14273,
+    "score": 4.45,
+    "reviews": 10760,
+    "blog_reviews": 14286,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -5690,9 +5684,9 @@
     "phone": "02-500-7335"
    },
    "rating": {
-    "pooled": 4.44,
-    "bayes": 4.44,
-    "total_reviews": 10797,
+    "pooled": 4.45,
+    "bayes": 4.45,
+    "total_reviews": 10793,
     "source": "네이버"
    },
    "nav": {
@@ -5920,7 +5914,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 1,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11620669",
@@ -5934,7 +5928,7 @@
     "y": 37.5086327,
     "score": 4.39,
     "reviews": 774,
-    "blog_reviews": 4227,
+    "blog_reviews": 4236,
     "status": "오늘 휴무",
     "new_open": false,
     "new_open_since": null,
@@ -6129,7 +6123,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-1053703601",
@@ -6142,8 +6136,8 @@
     "x": 126.8013856,
     "y": 37.7795341,
     "score": 4.8,
-    "reviews": 14163,
-    "blog_reviews": 3846,
+    "reviews": 14225,
+    "blog_reviews": 3847,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -6162,7 +6156,7 @@
     "kakao_url": "http://place.map.kakao.com/8067132",
     "kakao_road_address": "경기 파주시 월롱면 황소바위길 304",
     "rating": 3.8,
-    "review_count": 60,
+    "review_count": 61,
     "status": "Y",
     "dist_m": 0,
     "facility_icons": [],
@@ -6173,7 +6167,7 @@
    "rating": {
     "pooled": 4.8,
     "bayes": 4.8,
-    "total_reviews": 14223,
+    "total_reviews": 14286,
     "source": "네이버"
    },
    "nav": {
@@ -6272,7 +6266,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 6,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-19713256",
@@ -6286,7 +6280,7 @@
     "y": 37.5598353,
     "score": 4.42,
     "reviews": 4093,
-    "blog_reviews": 6307,
+    "blog_reviews": 6322,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -6451,7 +6445,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 5,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11583237",
@@ -6464,8 +6458,8 @@
     "x": 127.0190443,
     "y": 37.4338452,
     "score": 4.47,
-    "reviews": 23402,
-    "blog_reviews": 18276,
+    "reviews": 23405,
+    "blog_reviews": 18338,
     "status": "영업 중",
     "new_open": false,
     "new_open_since": null,
@@ -6480,7 +6474,7 @@
     "kakao_url": "http://place.map.kakao.com/8360993",
     "kakao_road_address": "경기 과천시 광명로 181",
     "rating": 4.4,
-    "review_count": 479,
+    "review_count": 478,
     "status": "Y",
     "dist_m": 31,
     "facility_icons": [
@@ -6498,7 +6492,7 @@
    "rating": {
     "pooled": 4.47,
     "bayes": 4.47,
-    "total_reviews": 23881,
+    "total_reviews": 23883,
     "source": "네이버"
    },
    "nav": {
@@ -6717,7 +6711,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-12845525",
@@ -6730,8 +6724,8 @@
     "x": 126.7609822,
     "y": 37.4573965,
     "score": 4.37,
-    "reviews": 826,
-    "blog_reviews": 12899,
+    "reviews": 825,
+    "blog_reviews": 12897,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -6765,7 +6759,7 @@
    "rating": {
     "pooled": 4.37,
     "bayes": 4.35,
-    "total_reviews": 1052,
+    "total_reviews": 1051,
     "source": "네이버"
    },
    "nav": {
@@ -6919,7 +6913,7 @@
     }
    ],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-35407573",
@@ -6932,8 +6926,8 @@
     "x": 126.8892697,
     "y": 37.3106786,
     "score": 4.42,
-    "reviews": 7352,
-    "blog_reviews": 1390,
+    "reviews": 7371,
+    "blog_reviews": 1392,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -6972,7 +6966,7 @@
    "rating": {
     "pooled": 4.42,
     "bayes": 4.42,
-    "total_reviews": 7410,
+    "total_reviews": 7429,
     "source": "네이버"
    },
    "nav": {
@@ -7099,8 +7093,8 @@
      "date": "2026.08.28."
     }
    ],
-   "evidence_days_ago": 105,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 112,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-13221909",
@@ -7113,8 +7107,8 @@
     "x": 127.2372231,
     "y": 37.9232113,
     "score": 4.27,
-    "reviews": 639,
-    "blog_reviews": 7942,
+    "reviews": 640,
+    "blog_reviews": 7945,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -7147,7 +7141,7 @@
    "rating": {
     "pooled": 4.27,
     "bayes": 4.26,
-    "total_reviews": 854,
+    "total_reviews": 855,
     "source": "네이버"
    },
    "nav": {
@@ -7458,7 +7452,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 4,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11636039",
@@ -7471,8 +7465,8 @@
     "x": 127.0385663,
     "y": 37.5419644,
     "score": 4.5,
-    "reviews": 1187,
-    "blog_reviews": 35690,
+    "reviews": 1188,
+    "blog_reviews": 35691,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -7487,7 +7481,7 @@
     "kakao_url": "http://place.map.kakao.com/11331488",
     "kakao_road_address": "",
     "rating": 4.6,
-    "review_count": 599,
+    "review_count": 600,
     "status": "Y",
     "dist_m": 275,
     "facility_icons": [
@@ -7506,7 +7500,7 @@
    "rating": {
     "pooled": 4.5,
     "bayes": 4.48,
-    "total_reviews": 1786,
+    "total_reviews": 1788,
     "source": "네이버"
    },
    "nav": {
@@ -7615,7 +7609,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 3,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-34590112",
@@ -7628,8 +7622,8 @@
     "x": 126.7555543,
     "y": 37.663938,
     "score": 4.37,
-    "reviews": 19731,
-    "blog_reviews": 8362,
+    "reviews": 19738,
+    "blog_reviews": 8384,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -7646,7 +7640,7 @@
     "kakao_url": "http://place.map.kakao.com/23738256",
     "kakao_road_address": "경기 고양시 일산서구 한류월드로 282",
     "rating": 4.0,
-    "review_count": 167,
+    "review_count": 168,
     "status": "Y",
     "dist_m": 18,
     "facility_icons": [
@@ -7664,7 +7658,7 @@
    "rating": {
     "pooled": 4.37,
     "bayes": 4.37,
-    "total_reviews": 19898,
+    "total_reviews": 19906,
     "source": "네이버"
    },
    "nav": {
@@ -7772,7 +7766,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-35506762",
@@ -7786,7 +7780,7 @@
     "y": 37.5567498,
     "score": 4.39,
     "reviews": 433,
-    "blog_reviews": 8857,
+    "blog_reviews": 8858,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -7968,7 +7962,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 1,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-13068233",
@@ -7981,8 +7975,8 @@
     "x": 127.0988395,
     "y": 37.6503945,
     "score": 4.18,
-    "reviews": 7649,
-    "blog_reviews": 2435,
+    "reviews": 7651,
+    "blog_reviews": 2436,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -8020,7 +8014,7 @@
    "rating": {
     "pooled": 4.18,
     "bayes": 4.18,
-    "total_reviews": 7649,
+    "total_reviews": 7651,
     "source": "네이버"
    },
    "nav": {
@@ -8176,8 +8170,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 92,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 99,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11656903",
@@ -8190,8 +8184,8 @@
     "x": 127.1333352,
     "y": 37.9672025,
     "score": 4.24,
-    "reviews": 11691,
-    "blog_reviews": 8540,
+    "reviews": 11688,
+    "blog_reviews": 8550,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -8230,7 +8224,7 @@
    "rating": {
     "pooled": 4.24,
     "bayes": 4.24,
-    "total_reviews": 11916,
+    "total_reviews": 11913,
     "source": "네이버"
    },
    "nav": {
@@ -8435,7 +8429,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-13542620",
@@ -8448,8 +8442,8 @@
     "x": 127.1367976,
     "y": 37.574801,
     "score": 4.31,
-    "reviews": 3254,
-    "blog_reviews": 6229,
+    "reviews": 3253,
+    "blog_reviews": 6230,
     "status": "24시간 운영",
     "new_open": false,
     "new_open_since": null,
@@ -8480,7 +8474,7 @@
    "rating": {
     "pooled": 4.31,
     "bayes": 4.31,
-    "total_reviews": 3304,
+    "total_reviews": 3303,
     "source": "네이버"
    },
    "nav": {
@@ -8593,7 +8587,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 0,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-35195643",
@@ -8606,8 +8600,8 @@
     "x": 127.0570465,
     "y": 37.1664666,
     "score": 4.45,
-    "reviews": 3159,
-    "blog_reviews": 3088,
+    "reviews": 3160,
+    "blog_reviews": 3101,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -8642,7 +8636,7 @@
    "rating": {
     "pooled": 4.45,
     "bayes": 4.44,
-    "total_reviews": 3345,
+    "total_reviews": 3346,
     "source": "네이버"
    },
    "nav": {
@@ -8745,8 +8739,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 87,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 94,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11491825",
@@ -8760,7 +8754,7 @@
     "y": 38.0704356,
     "score": 4.23,
     "reviews": 275,
-    "blog_reviews": 8731,
+    "blog_reviews": 8735,
     "status": "24시간 운영",
     "new_open": false,
     "new_open_since": null,
@@ -8997,8 +8991,8 @@
     "차량 68분(선호 60분 초과)"
    ],
    "plan_notes": [],
-   "evidence_days_ago": 91,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 98,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-12913212",
@@ -9011,8 +9005,8 @@
     "x": 127.49058,
     "y": 37.715629,
     "score": 4.18,
-    "reviews": 13473,
-    "blog_reviews": 6619,
+    "reviews": 13476,
+    "blog_reviews": 6630,
     "status": "운영 중",
     "new_open": false,
     "new_open_since": null,
@@ -9047,7 +9041,7 @@
    "rating": {
     "pooled": 4.18,
     "bayes": 4.18,
-    "total_reviews": 13618,
+    "total_reviews": 13621,
     "source": "네이버"
    },
    "nav": {
@@ -9192,8 +9186,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 87,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 94,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11491629",
@@ -9379,7 +9373,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 2,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-36480728",
@@ -9393,7 +9387,7 @@
     "y": 37.4134966,
     "score": 4.31,
     "reviews": 407,
-    "blog_reviews": 3254,
+    "blog_reviews": 3257,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -9551,7 +9545,7 @@
     }
    ],
    "evidence_days_ago": 4,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-20118926",
@@ -9564,8 +9558,8 @@
     "x": 126.6406007,
     "y": 37.3913127,
     "score": 4.39,
-    "reviews": 2041,
-    "blog_reviews": 10977,
+    "reviews": 2042,
+    "blog_reviews": 10974,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -9581,7 +9575,7 @@
     "kakao_url": "http://place.map.kakao.com/13577707",
     "kakao_road_address": "",
     "rating": 4.6,
-    "review_count": 304,
+    "review_count": 305,
     "status": "Y",
     "dist_m": 261,
     "facility_icons": [
@@ -9600,7 +9594,7 @@
    "rating": {
     "pooled": 4.39,
     "bayes": 4.38,
-    "total_reviews": 2345,
+    "total_reviews": 2347,
     "source": "네이버"
    },
    "nav": {
@@ -9696,7 +9690,7 @@
    "flags": [],
    "plan_notes": [],
    "evidence_days_ago": 1,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-13491272",
@@ -9709,8 +9703,8 @@
     "x": 127.3158958,
     "y": 37.5334334,
     "score": 4.18,
-    "reviews": 1304,
-    "blog_reviews": 21750,
+    "reviews": 1305,
+    "blog_reviews": 21769,
     "status": "24시간 운영",
     "new_open": false,
     "new_open_since": null,
@@ -9723,7 +9717,7 @@
     "kakao_url": "http://place.map.kakao.com/7845373",
     "kakao_road_address": "",
     "rating": 4.3,
-    "review_count": 191,
+    "review_count": 190,
     "status": "Y",
     "dist_m": 69,
     "facility_icons": [
@@ -9890,8 +9884,8 @@
      "date": "2026.09.09."
     }
    ],
-   "evidence_days_ago": 85,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 92,
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-13491056",
@@ -9905,7 +9899,7 @@
     "y": 37.5928394,
     "score": 4.17,
     "reviews": 1215,
-    "blog_reviews": 5626,
+    "blog_reviews": 5631,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -10038,7 +10032,7 @@
    ],
    "plan_notes": [],
    "evidence_days_ago": 6,
-   "verified_at": "2026-12-11"
+   "verified_at": "2026-12-18"
   },
   {
    "id": "naver-11583652",
@@ -10052,7 +10046,7 @@
     "y": 37.0945874,
     "score": 4.06,
     "reviews": 1023,
-    "blog_reviews": 2077,
+    "blog_reviews": 2078,
     "status": null,
     "new_open": false,
     "new_open_since": null,
@@ -10256,8 +10250,8 @@
    },
    "flags": [],
    "plan_notes": [],
-   "evidence_days_ago": 119,
-   "verified_at": "2026-12-11"
+   "evidence_days_ago": 126,
+   "verified_at": "2026-12-18"
   }
  ]
 }
